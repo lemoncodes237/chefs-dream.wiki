@@ -8,20 +8,20 @@ If that doesn't work, manually get it with the following command:
 
 The cooking stations in the game and their designated block can be found below.
 
-Cooking Pot: Cauldron
+**[Cooking Pot](https://github.com/lemoncodes237/chefs-dream/wiki/Cooking-Pot)**: Cauldron
 
-Fryer: Hopper
+**[Fryer](https://github.com/lemoncodes237/chefs-dream/wiki/Fryer)**: Hopper
 
-Oven: Smoker
+**[Oven](https://github.com/lemoncodes237/chefs-dream/wiki/Oven)**: Smoker
 
-Mixer: Brewing Stand
+**[Mixer](https://github.com/lemoncodes237/chefs-dream/wiki/Mixer)**: Brewing Stand
 
-Preparation Board: Wooden Pressure Plate (Any type)
+**[Preparation Board](https://github.com/lemoncodes237/chefs-dream/wiki/Preparation-Board)**: Wooden Pressure Plate (Any type)
 
-Grill: Iron Trapdoor (Must be bottom half)
+**[Grill](https://github.com/lemoncodes237/chefs-dream/wiki/Grill)**: Iron Trapdoor (Must be bottom half)
 
-Grinder: Grindstone
+**[Grinder](https://github.com/lemoncodes237/chefs-dream/wiki/Grinder)**: Grindstone
 
-Plate: Iron Pressure Plate
+**[Plate](https://github.com/lemoncodes237/chefs-dream/wiki/Plate)**: Iron Pressure Plate
 
-Barrel: Barrel (Duh)
+**[Barrel](https://github.com/lemoncodes237/chefs-dream/wiki/Barrel)**: Barrel (Duh)
