@@ -7,3 +7,7 @@ To get started, please look at the [Starting Guide](https://github.com/lemoncode
 For a list of all recipes, please look at the [Cookbook](https://github.com/lemoncodes237/chefs-dream/wiki/Cookbook). 
 
 For a documentation of the code, please look at the [Documentation](https://github.com/lemoncodes237/chefs-dream/blob/main/DOCUMENTATION.md).
+
+## Installation
+
+Download the datapack and the required resource pack. Put the resource pack in the `resourcepack` folder in your `.minecraft` folder and put the datapack in the `datapack` folder of your world or server. After installing, run the command `/reload` in your world to load the datapack. If you get the advancement "Chef's Dream", you've successfully installed the datapack!
