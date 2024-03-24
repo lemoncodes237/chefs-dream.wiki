@@ -1,5 +1,3 @@
-# Fryer
-
 A fryer can be created by crouch right clicking with a Cooking Station Maker while standing directly in front of a hopper and looking at it.
 
 In order to use a fryer, a heat source (campfire, fire, or magma block) must be present below the pot. Before adding ingredients, you must first add cooking oil into the fryer. You can get cooking oil by mixing a vanilla vegetable (beetroot, potato, or carrot) using a Mixer.
