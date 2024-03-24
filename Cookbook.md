@@ -1,5 +1,3 @@
-# Cookbook
-
 Everything is in alphabetical order.
 
 **Apple Juice** (4 Hunger, 10s Jump Boost I): Add sugar and apple into a mixer
