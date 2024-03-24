@@ -26,3 +26,7 @@
 [Plate](https://github.com/lemoncodes237/chefs-dream/wiki/Plate)
 
 [Preparation Board](https://github.com/lemoncodes237/chefs-dream/wiki/Preparation-Board)
+
+## Ingredients
+
+[Fruits and Vegetables](https://github.com/lemoncodes237/chefs-dream/wiki/Fruits-and-Vegetables)
