@@ -1,2 +1,6 @@
 ## [Home](https://github.com/lemoncodes237/chefs-dream/wiki)
-## [Starting Guide](https://github.com/lemoncodes237/chefs-dream/wiki/Starting-Guide)
+## Guides
+
+[Starting Guide](https://github.com/lemoncodes237/chefs-dream/wiki/Starting-Guide)
+
+[Cookbook](https://github.com/lemoncodes237/chefs-dream/wiki/Cookbook)
