@@ -1,5 +1,3 @@
-# Cooking Stations
-
 Cooking Stations are what you use to cook the various custom foods added by Chef's Dream. To create a station, walk right up to the designated block for that station and crouch right click with a Cooking Station Maker in your hand. To get a Cooking Station Maker, use the command
 
 `/trigger start_cooking`
