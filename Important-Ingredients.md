@@ -1,0 +1,5 @@
+This page lists some important ingredients that appear frequently in recipes and how to get them.
+
+- Dough: Put flour on a preparation board and splash it with a water bottle.
+- Flour: Grind wheat using a grinder.
+- Salt: Grind flint or quartz using a grinder.
