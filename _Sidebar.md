@@ -1,1 +1,1 @@
-Hi
+## [Home](https://github.com/lemoncodes237/chefs-dream/wiki)
