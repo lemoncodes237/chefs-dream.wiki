@@ -54,6 +54,8 @@ Everything is in alphabetical order.
 
 **Curry and Rice** (6 Hunger): Add salt, curry powder, and rice into a cooking pot
 
+**Curry Powder**: Grind dandelions
+
 **Curry Wings** (12 Hunger): Add chicken, salt, flour, and curry powder into a fryer
 
 **Dough**: Put flour on a preparation board and splash it with a water bottle
