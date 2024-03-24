@@ -6,6 +6,8 @@ If that doesn't work, manually get it with the following command:
 
 `/give @s carrot_on_a_stick{Tags:[“station_maker”]}`
 
+Once created, you can break a cooking station using a pickaxe.
+
 The cooking stations in the game and their designated block can be found below.
 
 **[Cooking Pot](https://github.com/lemoncodes237/chefs-dream/wiki/Cooking-Pot)**: Cauldron
