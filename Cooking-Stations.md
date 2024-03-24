@@ -16,7 +16,7 @@ Oven: Smoker
 
 Mixer: Brewing Stand
 
-Preparation Table: Wooden Pressure Plate (Any type)
+Preparation Board: Wooden Pressure Plate (Any type)
 
 Grill: Iron Trapdoor (Must be bottom half)
 
