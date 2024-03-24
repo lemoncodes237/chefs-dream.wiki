@@ -39,3 +39,5 @@ Currently, the datapack has the following cooking stations:
 New vegetables and fruits can be obtained by breaking grasses, ferns, leaves, or sweet berry bushes. All other ingredients are obtained through one of the cooking stations above.
 
 For more details, use a Cooking Station Maker on a bookshelf to get more guides, or reference the wiki on the github page. 
+
+For a list of all recipes, please look at the [Cookbook](https://github.com/lemoncodes237/chefs-dream/wiki/Cookbook).
