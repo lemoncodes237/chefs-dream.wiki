@@ -30,3 +30,5 @@
 ## Ingredients
 
 [Fruits and Vegetables](https://github.com/lemoncodes237/chefs-dream/wiki/Fruits-and-Vegetables)
+
+[Important Ingredients](https://github.com/lemoncodes237/chefs-dream/wiki/Important-Ingredients)
