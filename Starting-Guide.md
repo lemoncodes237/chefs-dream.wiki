@@ -14,7 +14,7 @@ Each cooking station has an associated station block. To create a cooking statio
 
 Using a Cooking Station Maker on a bookshelf will replace it with a chiseled bookshelf containing 6 books that can serve as guides. Use these books to learn how to get every food in the datapack.
 
-Some cooking stations (cooking pot, fryer, grill) require a heat source below the station. A heat source can a fire, campfire, or magma block.
+Some cooking stations (cooking pot, fryer, grill) require a heat source below the station. A heat source can be a fire, campfire, or magma block.
 
 Currently, the datapack has the following cooking stations:
 
