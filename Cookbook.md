@@ -18,6 +18,8 @@ Everything is in alphabetical order.
 
 **Cake**: Add three milk buckets, 1 dough, 1 egg, and 2 sugar into an oven
 
+**Caramel Donut** (7 Hunger): Add sugar, salt, and dough into a fryer
+
 **Cheese** (2 Hunger): Put salt and milk in a barrel, seal it, and wait 10 minutes
 
 **Cheeseburger** (20 Hunger): Add bread, beef, tomato, lettuce, and cheese into a fryer
