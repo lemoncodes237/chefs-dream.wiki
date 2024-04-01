@@ -84,6 +84,8 @@ Everything is in alphabetical order.
 
 **Honey Garlic Wings** (20 Hunger): Add chicken, honey, salt, flour, and garlic into a fryer
 
+**Hot Berry Wings** (17 Hunger): Add chicken, salt, flour, chile pepper, and sweet berries into a fryer
+
 **Hotdog** (16 Hunger): Add bread and sausage into a fryer
 
 **Jelly Donut** (8 Hunger): Add sugar, dough, and sweet berries into a fryer
