@@ -144,6 +144,8 @@ Everything is in alphabetical order.
 
 **Steamed Egg** (4 Hunger): Add egg and salt into a cooking pot
 
+**Steamed Rice** (3 Hunger): Add rice into a cooking pot
+
 **Sugar**: Grind sugar cane
 
 **Sweet Berry Banana Smoothie** (6 Hunger, 10s Speed II): Add sugar, sweet berries, and banana into a mixer
