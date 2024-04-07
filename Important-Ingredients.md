@@ -3,3 +3,4 @@ This page lists some important ingredients that appear frequently in recipes and
 - Dough: Put flour on a preparation board and splash it with a water bottle.
 - Flour: Grind wheat using a grinder.
 - Salt: Grind flint or quartz using a grinder.
+- Paprika: Grind nether warts or crimson roots using a grinder.
