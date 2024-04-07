@@ -14,7 +14,7 @@ Everything is in alphabetical order.
 
 **Bread** (5 Hunger): Add dough into an oven
 
-**Buffalo Wings** (14 Hunger): Add chicken, salt, flour, and chile pepper into a fryer
+**Buffalo Wings** (14 Hunger): Add chicken, salt, flour, and paprika into a fryer
 
 **Cake**: Add three milk buckets, 1 dough, 1 egg, and 2 sugar into an oven
 
@@ -31,8 +31,6 @@ Everything is in alphabetical order.
 **Chicken Pizza** (18 Hunger): Add chicken, dough, tomato, and cheese into an oven
 
 **Chicken Wings** (12 Hunger): Add chicken, salt, and flour into a fryer
-
-**Chile Pepper** (2 Hunger): Break grass
 
 **Chocolate** (2 Hunger): Put cocoa beans on a preparation board and infuse it with sugar
 
@@ -84,7 +82,7 @@ Everything is in alphabetical order.
 
 **Honey Garlic Wings** (20 Hunger): Add chicken, honey, salt, flour, and garlic into a fryer
 
-**Hot Berry Wings** (17 Hunger): Add chicken, salt, flour, chile pepper, and sweet berries into a fryer
+**Hot Berry Wings** (17 Hunger): Add chicken, salt, flour, paprika, and sweet berries into a fryer
 
 **Hotdog** (16 Hunger): Add bread and sausage into a fryer
 
@@ -92,7 +90,7 @@ Everything is in alphabetical order.
 
 **Ketchup**: Add sugar and tomato into a mixer
 
-**Kimchi** (6 Hunger): Put salt, lettuce, chile peppers, and garlic in a barrel; seal it; and wait 20 minutes
+**Kimchi** (6 Hunger): Put salt, lettuce, paprika, and garlic in a barrel; seal it; and wait 20 minutes
 
 **Korean Curry Rice** (1 minute saturation): Add potato, carrot, porkchop, salt, curry powder, onion, and rice into a cooking pot
 
@@ -124,6 +122,8 @@ Everything is in alphabetical order.
 
 **Orange Juice** (4 Hunger, 10s Night Vision): Add sugar and orange into a mixer
 
+**Paprika**: Grind nether wart or crimson roots
+
 **Pepperoni Pizza** (20 Hunger): Add porkchop, dough, tomato, and cheese into an oven
 
 **Pumpkin Pie** (8 Hunger): Add pumpkin, sugar, and dough into an oven
@@ -138,7 +138,7 @@ Everything is in alphabetical order.
 
 **Sausage Pizza** (20 Hunger): Add dough, sausage, tomato, and cheese into an oven
 
-**Spicy Ramen** (8 Hunger): Add salt, noodles, and chile pepper into a cooking pot
+**Spicy Ramen** (8 Hunger): Add salt, noodles, and paprika into a cooking pot
 
 **Steak** (8 Hunger): Grill beef
 
@@ -150,6 +150,6 @@ Everything is in alphabetical order.
 
 **Sweet Berry Banana Smoothie** (6 Hunger, 10s Speed II): Add sugar, sweet berries, and banana into a mixer
 
-**Sweet Chili Wings** (16 Hunger): Add chicken, sugar, salt, flour, and chile pepper into a fryer
+**Sweet Chili Wings** (16 Hunger): Add chicken, sugar, salt, flour, and paprika into a fryer
 
 **Tomato** (2 Hunger): Break ferns
