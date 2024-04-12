@@ -32,7 +32,7 @@ Everything is in alphabetical order.
 
 **Chicken Wings** (12 Hunger): Add chicken, salt, and flour into a fryer
 
-**Chocolate** (2 Hunger): Put sugar, milk, and cocoa beans in a barrel, seal it, and wait 5 minutes
+**Chocolate** (3 Hunger): Put sugar, milk, and cocoa beans in a barrel, seal it, and wait 5 minutes
 
 **Chocolate Donut** (8 Hunger): Add sugar, dough, and chocolate to a fryer
 
