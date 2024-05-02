@@ -1,40 +1,56 @@
 Everything is in alphabetical order.
 
-**Apple Juice** (4 Hunger, 10s Jump Boost I): Add sugar and apple into a mixer
+**Apple Juice** (4 Hunger, 10s Jump Boost I): Add sugar and apple to a mixer
 
-**Bagel** (6 Hunger): Add 1 sugar and dough into a fryer
+**Bagel** (6 Hunger): Add 1 sugar and dough to a fryer
 
-**Baked Potatoes** (5 Hunger): Add a potato into an oven or a fryer
+**Baked Potatoes** (5 Hunger): Add a potato to an oven or a fryer
 
 **Banana** (2 Hunger): Break jungle leaves
 
-**BBQ Wings** (20 Hunger): Add chicken, sugar, salt, flour, ketchup, and mustard into a fryer
+**Banana Bread** (12 Hunger): Add egg, sugar, dough, and banana to an oven
 
-**Beetroot Soup** (6 Hunger): Add 6 beetroot into a cooking pot
+**BBQ Wings** (20 Hunger): Add chicken, sugar, salt, flour, ketchup, and mustard to a fryer
 
-**Bread** (5 Hunger): Add dough into an oven
+**Beef Stew** (18 Hunger): Add potato, carrot, beetroot, and beef to a cooking pot
 
-**Buffalo Wings** (14 Hunger): Add chicken, salt, flour, and paprika into a fryer
+**Beetroot Soup** (6 Hunger): Add 6 beetroot to a cooking pot
 
-**Cake**: Add three milk buckets, 1 dough, 1 egg, and 2 sugar into an oven
+**Bread** (5 Hunger): Add dough to an oven
 
-**Caramel Donut** (7 Hunger): Add sugar, salt, and dough into a fryer
+**Brownies** (14 Hunger): Add egg, sugar, dough, and chocolate to an oven
+
+**Buffalo Wings** (14 Hunger): Add chicken, salt, flour, and paprika to a fryer
+
+**Cake**: Add three milk buckets, 1 dough, 1 egg, and 2 sugar to an oven
+
+**Caramel Donut** (7 Hunger): Add sugar, salt, and dough to a fryer
 
 **Cheese** (2 Hunger): Put salt and milk in a barrel, seal it, and wait 10 minutes
 
-**Cheeseburger** (20 Hunger): Add bread, beef, tomato, lettuce, and cheese into a fryer
+**Cheeseburger** (20 Hunger): Add bread, beef, tomato, lettuce, and cheese to a fryer
 
-**Cheese Pizza** (12 Hunger): Add dough, tomato, and cheese into an oven
+**Cheese Pizza** (12 Hunger): Add dough, tomato, and cheese to an oven
 
-**Chicken Curry** (14 Hunger): Add chicken, salt, curry powder, and rice into a cooking pot
+**Chicken Broth** (8 Hunger): Add chicken and salt to a cooking pot
 
-**Chicken Pizza** (18 Hunger): Add chicken, dough, tomato, and cheese into an oven
+**Chicken Curry** (14 Hunger): Add chicken, salt, curry powder, and rice to a cooking pot
 
-**Chicken Wings** (12 Hunger): Add chicken, salt, and flour into a fryer
+**Chicken Noodle Soup** (16 Hunger): Add carrot, chicken, noodles, and onion to a cooking pot
+
+**Chicken Pizza** (18 Hunger): Add chicken, dough, tomato, and cheese to an oven
+
+**Chicken Wings** (12 Hunger): Add chicken, salt, and flour to a fryer
+
+**Chili Cheese Dog** (20 Hunger): Put bread, sausage, tomato, and cheese to a fryer
 
 **Chocolate** (3 Hunger): Put sugar, milk, and cocoa beans in a barrel, seal it, and wait 5 minutes
 
 **Chocolate Donut** (8 Hunger): Add sugar, dough, and chocolate to a fryer
+
+**Cod Stew** (16 Hunger): Add potato, egg, cod, and tomato to a cooking pot
+
+**Coffee** (1 Hunger, 1m Night Vision): Add cocoa beans to a mixer
 
 **Cooked Chicken** (6 Hunger): Grill a chicken
 
@@ -48,108 +64,140 @@ Everything is in alphabetical order.
 
 **Cooked Salmon** (6 Hunger): Grill salmon
 
-**Cookies** (2 Hunger Each, Makes 8): Add dough and chocolate into an oven
+**Cookies** (2 Hunger Each, Makes 8): Add dough and chocolate to an oven
 
-**Cooking Oil**: Add one vanilla vegetable (carrot, potato, or beetroot) into a mixer
+**Cooking Oil**: Add one vanilla vegetable (carrot, potato, or beetroot) to a mixer
 
-**Curry and Rice** (6 Hunger): Add salt, curry powder, and rice into a cooking pot
+**Curry and Rice** (6 Hunger): Add salt, curry powder, and rice to a cooking pot
 
 **Curry Powder**: Grind dandelions
 
-**Curry Wings** (12 Hunger): Add chicken, salt, flour, and curry powder into a fryer
+**Curry Wings** (12 Hunger): Add chicken, salt, flour, and curry powder to a fryer
 
 **Dough**: Put flour on a preparation board and splash it with a water bottle
 
 **Dried Kelp**: Grill kelp
 
+**Egg Noodle Soup** (12 Hunger): Add egg, dried kelp, salt, and noodles to a cooking pot
+
 **Flour**: Grind wheat
 
-**French Fries** (6 Hunger): Add potato and salt into a fryer
+**French Fries** (6 Hunger): Add potato and salt to a fryer
 
-**Fried Egg** (4 Hunger): Add egg and salt into a fryer
+**Fried Egg** (4 Hunger): Add egg and salt to a fryer
+
+**Fruit Punch** (8 Hunger, 10s Speed II): Add apple, melon, sugar, and orange to a mixer
 
 **Garlic** (2 Hunger): Break ferns
 
-**Garnished Hotdog** (20 Hunger): Add bread, sausage, ketchup, and mustard into a fryer
+**Garnished Hotdog** (20 Hunger): Add bread, sausage, ketchup, and mustard to a fryer
 
-**Glazed Donut** (7 Hunger): Add 2 sugar and 1 dough into a fryer
+**Glazed Donut** (7 Hunger): Add 2 sugar and 1 dough to a fryer
+
+**Glow Berry Delight** (8 Hunger, 10s Absorption II, 10s Glowing): Add glow berries, sugar, sweet berries, and lemon to a mixer
+
+**Grilled Salmon** (1 Minute Saturation): Add potato, salmon, salt, lettuce, onion, garlic, and lemon to a fryer
 
 **Ham** (3 Hunger): Put a porkchop on a preparation board and cut it with a sword
 
-**Hamburger** (18 Hunger): Add bread, beef, tomato, and lettuce into a fryer
+**Hamburger** (18 Hunger): Add bread, beef, tomato, and lettuce to a fryer
 
-**Ham Pizza** (20 Hunger): Put dough, ham, tomato, and cheese into an oven
+**Ham Pizza** (20 Hunger): Put dough, ham, tomato, and cheese to an oven
 
-**Honey Garlic Wings** (20 Hunger): Add chicken, honey, salt, flour, and garlic into a fryer
+**Honey Cookie** (2 Hunger Each, Makes 6): Add egg, sugar, honey, and dough to an oven
 
-**Hot Berry Wings** (17 Hunger): Add chicken, salt, flour, paprika, and sweet berries into a fryer
+**Honey Garlic Wings** (20 Hunger): Add chicken, honey, salt, flour, and garlic to a fryer
 
-**Hotdog** (16 Hunger): Add bread and sausage into a fryer
+**Honey Glazed Ham** (1 Minute Saturation): Add apple, honey, salt, ham, rice, sweet berries, and mustard to a fryer
 
-**Jelly Donut** (8 Hunger): Add sugar, dough, and sweet berries into a fryer
+**Hot Berry Wings** (17 Hunger): Add chicken, salt, flour, paprika, and sweet berries to a fryer
 
-**Ketchup**: Add sugar and tomato into a mixer
+**Hot Chocolate** (4 Hunger, 10s Fire Resistance): Add chocolate to a mixer
+
+**Hotdog** (16 Hunger): Add bread and sausage to a fryer
+
+**Jelly Donut** (8 Hunger): Add sugar, dough, and sweet berries to a fryer
+
+**Ketchup**: Add sugar and tomato to a mixer
 
 **Kimchi** (6 Hunger): Put salt, lettuce, paprika, and garlic in a barrel; seal it; and wait 20 minutes
 
-**Korean Curry Rice** (1 minute saturation): Add potato, carrot, porkchop, salt, curry powder, onion, and rice into a cooking pot
+**Korean Curry Rice** (1 Minute Saturation): Add potato, carrot, porkchop, salt, curry powder, onion, and rice to a cooking pot
 
 **Lemon** (2 Hunger): Break birch leaves
 
-**Lemonade** (4 Hunger, 10s Speed I): Add sugar and lemon into a mixer
+**Lemonade** (4 Hunger, 10s Speed I): Add sugar and lemon to a mixer
 
-**Lemon Donut** (8 Hunger): Add sugar, dough, and lemon into a fryer
+**Lemon Donut** (8 Hunger): Add sugar, dough, and lemon to a fryer
 
-**Lemon Pepper Wings** (14 Hunger): Add chicken, salt, flour, and lemon into a fryer
+**Lemon Pepper Wings** (14 Hunger): Add chicken, salt, flour, and lemon to a fryer
 
 **Lettuce** (2 Hunger): Touch, I mean, Break grass
 
-**Mushroom Pizza** (14 Hunger): Add mushroom, dough, tomato, and cheese into an oven
+**Melon Juice** (4 Hunger, 10s Absorption I): Add melon and sugar to a mixer
 
-**Mushroom Stew** (6 Hunger): Add 2 mushrooms into a cooking pot
+**Mushroom Pizza** (14 Hunger): Add mushroom, dough, tomato, and cheese to an oven
 
-**Mustard**: Add salt and lemon into a mixer
+**Mushroom Stew** (6 Hunger): Add 2 mushrooms to a cooking pot
+
+**Mustard**: Add salt and lemon to a mixer
 
 **Noodles**: Put dough on a preparation board and cut it with a sword
 
 **Onion** (2 Hunger): Break grass
 
-**Onion Pizza** (14 Hunger): Add dough, tomato, onion, and cheese into an oven
+**Onion Pizza** (14 Hunger): Add dough, tomato, onion, and cheese to an oven
 
-**Onion Rings** (8 Hunger): Add salt, flour, and onion into a fryer
+**Onion Rings** (8 Hunger): Add salt, flour, and onion to a fryer
 
 **Orange** (2 Hunger): Break acacia leaves
 
-**Orange Juice** (4 Hunger, 10s Night Vision): Add sugar and orange into a mixer
+**Orange Bar** (12 Hunger): Add egg, sugar, dough, and orange to an oven
+
+**Orange Juice** (4 Hunger, 10s Night Vision): Add sugar and orange to a mixer
 
 **Paprika**: Grind nether wart or crimson roots
 
-**Pepperoni Pizza** (20 Hunger): Add porkchop, dough, tomato, and cheese into an oven
+**Pepperoni Pizza** (20 Hunger): Add porkchop, dough, tomato, and cheese to an oven
 
-**Pumpkin Pie** (8 Hunger): Add pumpkin, sugar, and dough into an oven
+**Pumpkin Pie** (8 Hunger): Add pumpkin, sugar, and dough to an oven
 
-**Ramen** (6 Hunger): Add salt and noodles into a cooking pot
+**Pumpkin Soup** (7 Hunger): Add garlic and pumpkin to a cooking pot.
+
+**Ramen** (6 Hunger): Add salt and noodles to a cooking pot
 
 **Rice**: Grind beetroot seeds
+
+**Roast Chicken**: Add potato, carrot, beetroot, bread, chicken, salt, and onion to a fryer
+
+**Roasted Mutton Chops** (1 Minute Saturation): Add potato, beetroot, mushroom, mutton, salt, onion, and rice to a fryer
 
 **Salt**: Grind flint or quartz
 
 **Sausage** (3 Hunger): Put beef on a preparation board and cut it with a sword
 
-**Sausage Pizza** (20 Hunger): Add dough, sausage, tomato, and cheese into an oven
+**Sausage Pizza** (20 Hunger): Add dough, sausage, tomato, and cheese to an oven
 
-**Spicy Ramen** (8 Hunger): Add salt, noodles, and paprika into a cooking pot
+**Snickerdoodle** (2 Hunger Each, Makes 6): Add egg, sugar, salt, and dough to an oven
+
+**Spaghetti with Meatballs** (16 Hunger): Add beef, salt, noodles, and tomato to a cooking pot
+
+**Spicy Ramen** (8 Hunger): Add salt, noodles, and paprika to a cooking pot
 
 **Steak** (8 Hunger): Grill beef
 
-**Steamed Egg** (4 Hunger): Add egg and salt into a cooking pot
+**Steak and Potatoes** (1 Minute Saturation): Add potato, beef, salt, onion, garlic, rice, and paprika to a fryer
 
-**Steamed Rice** (3 Hunger): Add rice into a cooking pot
+**Steamed Egg** (4 Hunger): Add egg and salt to a cooking pot
+
+**Steamed Rice** (3 Hunger): Add rice to a cooking pot
 
 **Sugar**: Grind sugar cane
 
-**Sweet Berry Banana Smoothie** (6 Hunger, 10s Speed II): Add sugar, sweet berries, and banana into a mixer
+**Sweet Berry Banana Smoothie** (6 Hunger, 10s Speed II): Add sugar, sweet berries, and banana to a mixer
 
-**Sweet Chili Wings** (16 Hunger): Add chicken, sugar, salt, flour, and paprika into a fryer
+**Sweet Berry Cookie** (2 Hunger Each, Makes 6): Add egg, sugar, dough, and sweet berries to an oven
+
+**Sweet Chili Wings** (16 Hunger): Add chicken, sugar, salt, flour, and paprika to a fryer
 
 **Tomato** (2 Hunger): Break ferns
