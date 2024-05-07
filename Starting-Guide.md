@@ -8,13 +8,13 @@ After you loaded up the datapack, use this command to get the Cooking Station Ma
 
 If that doesn’t work, manually get it with the following command:
 
-`/give @s carrot_on_a_stick[custom_name='[{"text":"Cooking Station Maker","italic":false}]',custom_data={Tags:["station_maker"]}]`
+`/give @s carrot_on_a_stick[custom_name='[{"text":"Cooking Station Maker","italic":false}]',custom_data={Tags:["station_maker"]},custom_model_data=2370000]`
 
 Note that the trigger commands can be run by players **even if they are not opped.**
 
 Each cooking station has an associated station block. To create a cooking station, crouch right click with a Cooking Station Maker while looking at a station block directly in front of it. To revert a cooking station back to a regular Minecraft block, use a pickaxe. 
 
-Using a Cooking Station Maker on a bookshelf will replace it with a chiseled bookshelf containing 6 books that can serve as guides. Use these books to learn how to get every food in the datapack.
+Using a Cooking Station Maker on a chiseled bookshelf will fill it with 6 guide books. Use these books to learn how to get every food in the datapack.
 
 Some cooking stations (cooking pot, fryer, grill) require a heat source below the station. A heat source can be a fire, campfire, or magma block.
 
@@ -34,12 +34,14 @@ Currently, the datapack has the following cooking stations:
 
 - Barrel: Created from a Barrel. Add ingredients into the barrel then use a shovel to seal it. After enough time has passed, right click on the barrel to get the results. Unlike other cooking stations, a barrel allows you to craft in bulk. (For example, adding 15 salt and 16 milk to a barrel and sealing it wil result in 15 cheese.)
 
+- Ice Cream Machine: Created from a Daylight Detector. You must add snowballs and milk to the ice cream machine before you can make ice cream. There is no ice cream cookbook, but all the recipes can be found on the wiki page [here](https://github.com/lemoncodes237/chefs-dream/wiki/Ice-Cream-Machine).
+
 - Dish: Created from an Iron Pressure Plate. Place any item on the plate, then use an empty hand to get it back. After use, it must be washed with a water bottle or sponge to be used again.
 
 - Grill: Created from an Iron Trapdoor (must be bottom half). Put raw meat or fish (or some other things) on the grill after placing a heat source below it to cook it.
 
-New vegetables and fruits can be obtained by breaking grasses, ferns, leaves, or sweet berry bushes. All other ingredients are obtained through one of the cooking stations above.
+New vegetables and fruits can be obtained by breaking grasses, ferns, or leaves. All other ingredients are obtained through one of the cooking stations above.
 
-For more details, use a Cooking Station Maker on a bookshelf to get more guides, or reference the wiki on the github page. 
+For more details, use a Cooking Station Maker on a bookshelf to get more guides, or reference the rest of the wiki.
 
 For a list of all recipes, please look at the [Cookbook](https://github.com/lemoncodes237/chefs-dream/wiki/Cookbook).
