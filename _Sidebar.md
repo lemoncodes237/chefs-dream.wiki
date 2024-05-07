@@ -27,6 +27,8 @@
 
 [Preparation Board](https://github.com/lemoncodes237/chefs-dream/wiki/Preparation-Board)
 
+[Ice Cream Machine](https://github.com/lemoncodes237/chefs-dream/wiki/Ice-Cream-Machine)
+
 ## Ingredients
 
 [Fruits and Vegetables](https://github.com/lemoncodes237/chefs-dream/wiki/Fruits-and-Vegetables)
