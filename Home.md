@@ -8,7 +8,7 @@ For a list of all recipes, please look at the [Cookbook](https://github.com/lemo
 
 For a documentation of the code, please look at the [Documentation](https://github.com/lemoncodes237/chefs-dream/blob/main/DOCUMENTATION.md).
 
-For the change log, please look at the [Changelog](https://github.com/lemoncodes237/chefs-dream/blob/main/CHANGELOG.md).
+For a list of updates, please look at the [Changelog](https://github.com/lemoncodes237/chefs-dream/blob/main/CHANGELOG.md).
 
 For a list of bugs, please look at the [Bugs Document](https://github.com/lemoncodes237/chefs-dream/blob/main/BUGS.md).
 
