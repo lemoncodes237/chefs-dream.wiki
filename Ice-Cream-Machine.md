@@ -8,24 +8,24 @@ Once you're done adding ingredients, you can right click on the machine with a b
 
 As there is no cookbook in the game for the ice cream machine, all the recipes are listed here:
 
-**Vanilla Ice Cream** (6 Hunger): Sugar x2
+- **Vanilla Ice Cream** (6 Hunger): Sugar x2
 
-**Chocolate Ice Cream** (7 Hunger): Sugar, Chocolate
+- **Chocolate Ice Cream** (7 Hunger): Sugar, Chocolate
 
-**Sweet Berry Ice Cream** (6 Hunger): Sugar, Sweet Berries
+- **Sweet Berry Ice Cream** (6 Hunger): Sugar, Sweet Berries
 
-**Glow Berry Ice Cream** (6 Hunger, 10s Glowing I): Glow Berries, Sugar
+- **Glow Berry Ice Cream** (6 Hunger, 10s Glowing I): Glow Berries, Sugar
 
-**Melon Ice Cream** (6 Hunger): Melon Slice, Sugar
+- **Melon Ice Cream** (6 Hunger): Melon Slice, Sugar
 
-**Apple Ice Cream** (8 Hunger): Apple, Sugar
+- **Apple Ice Cream** (8 Hunger): Apple, Sugar
 
-**Lemon Ice Cream** (8 Hunger): Sugar, Lemon
+- **Lemon Ice Cream** (8 Hunger): Sugar, Lemon
 
-**Banana Ice Cream** (8 Hunger): Sugar, Banana
+- **Banana Ice Cream** (8 Hunger): Sugar, Banana
 
-**Orange Ice Cream** (8 Hunger): Sugar, Orange
+- **Orange Ice Cream** (8 Hunger): Sugar, Orange
 
-**Coffee Ice Cream** (5 Hunger): Sugar, Cocoa Beans
+- **Coffee Ice Cream** (5 Hunger): Sugar, Cocoa Beans
 
-**Neapolitan Ice Cream** (12 Hunger): Sugar x2, Sweet Berries, Chocolate
+- **Neapolitan Ice Cream** (12 Hunger): Sugar x2, Sweet Berries, Chocolate
