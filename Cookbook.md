@@ -1,5 +1,7 @@
 Everything is in alphabetical order.
 
+**Apple Ice Cream** (8 Hunger): Add apple and sugar to an ice cream machine
+
 **Apple Juice** (4 Hunger, 10s Jump Boost I): Add sugar and apple to a mixer
 
 **Bagel** (6 Hunger): Add 1 sugar and dough to a fryer
@@ -9,6 +11,8 @@ Everything is in alphabetical order.
 **Banana** (2 Hunger): Break jungle leaves
 
 **Banana Bread** (12 Hunger): Add egg, sugar, dough, and banana to an oven
+
+**Banana Ice Cream** (8 Hunger): Add sugar and banana to an ice cream machine
 
 **BBQ Wings** (20 Hunger): Add chicken, sugar, salt, flour, ketchup, and mustard to a fryer
 
@@ -48,9 +52,13 @@ Everything is in alphabetical order.
 
 **Chocolate Donut** (8 Hunger): Add sugar, dough, and chocolate to a fryer
 
+**Chocolate Ice Cream** (7 Hunger): Add sugar and chocolate to an ice cream machine
+
 **Cod Stew** (16 Hunger): Add potato, egg, cod, and tomato to a cooking pot
 
 **Coffee** (1 Hunger, 1m Night Vision): Add cocoa beans to a mixer
+
+**Coffee Ice Cream** (5 Hunger): Add sugar and cocoa beans to an ice cream machine
 
 **Cooked Chicken** (6 Hunger): Grill a chicken
 
@@ -96,6 +104,8 @@ Everything is in alphabetical order.
 
 **Glow Berry Delight** (8 Hunger, 10s Absorption II, 10s Glowing): Add glow berries, sugar, sweet berries, and lemon to a mixer
 
+**Glow Berry Ice Cream** (6 Hunger, 10s Glowing): Add glow berries and sugar to an ice cream machine
+
 **Grilled Salmon** (1 Minute Saturation): Add potato, salmon, salt, lettuce, onion, garlic, and lemon to a fryer
 
 **Ham** (3 Hunger): Put a porkchop on a preparation board and cut it with a sword
@@ -130,9 +140,13 @@ Everything is in alphabetical order.
 
 **Lemon Donut** (8 Hunger): Add sugar, dough, and lemon to a fryer
 
+**Lemon Ice Cream** (8 Hunger): Add sugar and lemon to an ice cream machine
+
 **Lemon Pepper Wings** (14 Hunger): Add chicken, salt, flour, and lemon to a fryer
 
 **Lettuce** (2 Hunger): Touch, I mean, Break grass
+
+**Melon Ice Cream** (6 Hunger): Add melon and sugar to an ice cream machine
 
 **Melon Juice** (4 Hunger, 10s Absorption I): Add melon and sugar to a mixer
 
@@ -141,6 +155,8 @@ Everything is in alphabetical order.
 **Mushroom Stew** (6 Hunger): Add 2 mushrooms to a cooking pot
 
 **Mustard**: Add salt and lemon to a mixer
+
+**Neapolitan Ice Cream** (12 Hunger): Add sweet berries, chocolate, and two sugar to an ice cream machine
 
 **Noodles**: Put dough on a preparation board and cut it with a sword
 
@@ -153,6 +169,8 @@ Everything is in alphabetical order.
 **Orange** (2 Hunger): Break acacia leaves
 
 **Orange Bar** (12 Hunger): Add egg, sugar, dough, and orange to an oven
+
+**Orange Ice Cream** (8 Hunger): Add sugar and orange to an ice cream machine
 
 **Orange Juice** (4 Hunger, 10s Night Vision): Add sugar and orange to a mixer
 
@@ -198,6 +216,10 @@ Everything is in alphabetical order.
 
 **Sweet Berry Cookie** (2 Hunger Each, Makes 6): Add egg, sugar, dough, and sweet berries to an oven
 
+**Sweet Berry Ice Cream** (6 Hunger): Add sugar and sweet berries to an ice cream machine
+
 **Sweet Chili Wings** (16 Hunger): Add chicken, sugar, salt, flour, and paprika to a fryer
 
 **Tomato** (2 Hunger): Break ferns
+
+**Vanilla Ice Cream** (6 Hunger): Add two sugar to an ice cream machine
