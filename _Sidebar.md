@@ -29,6 +29,10 @@
 
 [Ice Cream Machine](https://github.com/lemoncodes237/chefs-dream/wiki/Ice-Cream-Machine)
 
+## Miscellaneous Cooking
+
+[Sushi](https://github.com/lemoncodes237/chefs-dream/wiki/Sushi)
+
 ## Ingredients
 
 [Fruits and Vegetables](https://github.com/lemoncodes237/chefs-dream/wiki/Fruits-and-Vegetables)
