@@ -1,5 +1,3 @@
-**This is for the upcoming v1.1.0 update to Chef's Dream. It is not in v1.0.0.**
-
 An ice cream machine can be created by crouch right clicking with a Cooking Station Maker while standing directly in front of a daylight sensor.
 
 You can add ingredients into an ice cream machine by right clicking on it with the ingredient in your hand. In order to make ice cream, you must first add snowballs and milk to the ice cream machine.
