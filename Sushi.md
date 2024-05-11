@@ -4,7 +4,7 @@ Sushi can be made through the preparation board. To start making sushi, right cl
 
 After putting dried kelp and steamed rice on the preparation board, you can put up to three ingredients in your sushi. Once you are done, **left click** on the sushi with an **empty hand** to get your roll. After making sushi, you can go back to using your preparation board as usual.
 
-As there are no cookbooks in the game that lists sushi recipes, they are listed below. Note that unlike other recipes, you can usually add extra ingredients to the sushi without it becoming invalid. (For example, making sushi with cod and lettuce results in a cod roll instead of a default sushi.)
+As there are no cookbooks in the game that list sushi recipes, they are listed below. Note that unlike other recipes, you can usually add extra ingredients to the sushi without it becoming invalid. (For example, making sushi with cod and lettuce results in a cod roll instead of a default sushi.)
 
 - **Cod Roll** (12 Hunger): Cod
 
