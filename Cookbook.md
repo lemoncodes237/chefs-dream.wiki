@@ -54,6 +54,8 @@ Everything is in alphabetical order.
 
 **Chocolate Ice Cream** (7 Hunger): Add sugar and chocolate to an ice cream machine
 
+**Cod Roll** (12 Hunger): Make sushi with cod
+
 **Cod Stew** (16 Hunger): Add potato, egg, cod, and tomato to a cooking pot
 
 **Coffee** (1 Hunger, 1m Night Vision): Add cocoa beans to a mixer
@@ -75,6 +77,10 @@ Everything is in alphabetical order.
 **Cookies** (2 Hunger Each, Makes 8): Add dough and chocolate to an oven
 
 **Cooking Oil**: Add one vanilla vegetable (carrot, potato, or beetroot) to a mixer
+
+**Cream Cheese**: Put sugar and milk in a barrel, seal it, and wait 5 minutes
+
+**C Roll** (15 Hunger): Make sushi with cod and carrot
 
 **Curry and Rice** (6 Hunger): Add salt, curry powder, and rice to a cooking pot
 
@@ -113,6 +119,8 @@ Everything is in alphabetical order.
 **Hamburger** (18 Hunger): Add bread, beef, tomato, and lettuce to a fryer
 
 **Ham Pizza** (20 Hunger): Put dough, ham, tomato, and cheese to an oven
+
+**Ham Roll** (17 Hunger): Make sushi with ham and carrot
 
 **Honey Cookie** (2 Hunger Each, Makes 6): Add egg, sugar, honey, and dough to an oven
 
@@ -178,6 +186,8 @@ Everything is in alphabetical order.
 
 **Pepperoni Pizza** (20 Hunger): Add porkchop, dough, tomato, and cheese to an oven
 
+**Philly Roll** (20 Hunger): Make sushi with salmon, cream cheese, and lettuce
+
 **Pumpkin Pie** (8 Hunger): Add pumpkin, sugar, and dough to an oven
 
 **Pumpkin Soup** (7 Hunger): Add garlic and pumpkin to a cooking pot.
@@ -190,6 +200,8 @@ Everything is in alphabetical order.
 
 **Roasted Mutton Chops** (1 Minute Saturation): Add potato, beetroot, mushroom, mutton, salt, onion, and rice to a fryer
 
+**Salmon Roll** (14 Hunger): Make sushi with salmon
+
 **Salt**: Grind flint or quartz
 
 **Sausage** (3 Hunger): Put beef on a preparation board and cut it with a sword
@@ -201,6 +213,8 @@ Everything is in alphabetical order.
 **Spaghetti with Meatballs** (16 Hunger): Add beef, salt, noodles, and tomato to a cooking pot
 
 **Spicy Ramen** (8 Hunger): Add salt, noodles, and paprika to a cooking pot
+
+**Spicy Salmon Roll** (18 Hunger): Make sushi with salmon, lettuce, and paprika
 
 **Steak** (8 Hunger): Grill beef
 
@@ -222,4 +236,12 @@ Everything is in alphabetical order.
 
 **Tomato** (2 Hunger): Break ferns
 
+**Triple Fish Roll** (20 Hunger): Make sushi with cod, salmon, and tropical fish
+
+**Tropical Cream Roll** (15 Hunger): Make sushi with tropical fish and cream cheese
+
+**Tropical Fish Roll** (12 Hunger): Make sushi with tropical fish
+
 **Vanilla Ice Cream** (6 Hunger): Add two sugar to an ice cream machine
+
+**Vegetable Roll** (12 Hunger): Make sushi with carrot and lettuce
