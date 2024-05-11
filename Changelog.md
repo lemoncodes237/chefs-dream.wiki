@@ -1,5 +1,3 @@
-# Chef's Dream Changelog
-
 ## v1.2: The Sushi Update
 
 5/11/2024
