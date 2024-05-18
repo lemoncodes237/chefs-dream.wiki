@@ -22,6 +22,8 @@ Everything is in alphabetical order.
 
 **Bread** (5 Hunger): Add dough to an oven
 
+**Bread Slice** (1 Hunger Each, Makes 5): Put bread on a preparation board and cut it with a sword
+
 **Brownies** (14 Hunger): Add egg, sugar, dough, and chocolate to an oven
 
 **Buffalo Wings** (14 Hunger): Add chicken, salt, flour, and paprika to a fryer
@@ -32,9 +34,11 @@ Everything is in alphabetical order.
 
 **Cheese** (2 Hunger): Put salt and milk in a barrel, seal it, and wait 10 minutes
 
-**Cheeseburger** (20 Hunger): Add bread, beef, tomato, lettuce, and cheese to a fryer
+**Cheeseburger** (20 Hunger): Make a sandwich with steak, tomato, lettuce, and cheese
 
 **Cheese Pizza** (12 Hunger): Add dough, tomato, and cheese to an oven
+
+**Cheese Steak Sandwich** (16 Hunger): Make a sandwich with steak, onion, and cheese
 
 **Chicken Broth** (8 Hunger): Add chicken and salt to a cooking pot
 
@@ -43,6 +47,8 @@ Everything is in alphabetical order.
 **Chicken Noodle Soup** (16 Hunger): Add carrot, chicken, noodles, and onion to a cooking pot
 
 **Chicken Pizza** (18 Hunger): Add chicken, dough, tomato, and cheese to an oven
+
+**Chicken Sandwich** (14 Hunger): Make a sandwich with cooked chicken and lettuce
 
 **Chicken Wings** (12 Hunger): Add chicken, salt, and flour to a fryer
 
@@ -94,6 +100,8 @@ Everything is in alphabetical order.
 
 **Egg Noodle Soup** (12 Hunger): Add egg, dried kelp, salt, and noodles to a cooking pot
 
+**Egg Sandwich** (8 Hunger): Make a sandwich with fried egg
+
 **Flour**: Grind wheat
 
 **French Fries** (6 Hunger): Add potato and salt to a fryer
@@ -112,15 +120,19 @@ Everything is in alphabetical order.
 
 **Glow Berry Ice Cream** (6 Hunger, 10s Glowing): Add glow berries and sugar to an ice cream machine
 
+**Grilled Chicken Sandwich** (19 Hunger): Make a sandwich with cooked chicken, tomato, lettuce, and onion
+
 **Grilled Salmon** (1 Minute Saturation): Add potato, salmon, salt, lettuce, onion, garlic, and lemon to a fryer
 
 **Ham** (3 Hunger): Put a porkchop on a preparation board and cut it with a sword
 
-**Hamburger** (18 Hunger): Add bread, beef, tomato, and lettuce to a fryer
+**Hamburger** (18 Hunger): Make a sandwich with steak, tomato, and lettuce
 
 **Ham Pizza** (20 Hunger): Put dough, ham, tomato, and cheese to an oven
 
 **Ham Roll** (17 Hunger): Make sushi with ham and carrot
+
+**Ham Sandwich** (14 Hunger): Make a sandwich with ham and cheese
 
 **Honey Cookie** (2 Hunger Each, Makes 6): Add egg, sugar, honey, and dough to an oven
 
@@ -186,7 +198,7 @@ Everything is in alphabetical order.
 
 **Pepperoni Pizza** (20 Hunger): Add porkchop, dough, tomato, and cheese to an oven
 
-**Philly Roll** (20 Hunger): Make sushi with salmon, cream cheese, and lettuce
+**Philly Roll** (20 Hunger): Make sushi with salmon, cream cheese, and sea pickle
 
 **Pumpkin Pie** (8 Hunger): Add pumpkin, sugar, and dough to an oven
 
@@ -214,7 +226,7 @@ Everything is in alphabetical order.
 
 **Spicy Ramen** (8 Hunger): Add salt, noodles, and paprika to a cooking pot
 
-**Spicy Salmon Roll** (18 Hunger): Make sushi with salmon, lettuce, and paprika
+**Spicy Salmon Roll** (18 Hunger): Make sushi with salmon, paprika, and sea pickle
 
 **Steak** (8 Hunger): Grill beef
 
@@ -244,4 +256,8 @@ Everything is in alphabetical order.
 
 **Vanilla Ice Cream** (6 Hunger): Add two sugar to an ice cream machine
 
+**Vegetable Cheese Sandwich** (12 Hunger): Make a sandwich with tomato, onion, and cheese
+
 **Vegetable Roll** (12 Hunger): Make sushi with carrot and lettuce
+
+**Vegetable Sandwich** (12 Hunger): Make a sandwich with carrot, tomato, lettuce, and onion
