@@ -208,7 +208,7 @@ Everything is in alphabetical order.
 
 **Rice**: Grind beetroot seeds
 
-**Roast Chicken**: Add potato, carrot, beetroot, bread, chicken, salt, and onion to a fryer
+**Roast Chicken** (1 Minute Saturation): Add potato, carrot, beetroot, bread, chicken, salt, and onion to a fryer
 
 **Roasted Mutton Chops** (1 Minute Saturation): Add potato, beetroot, mushroom, mutton, salt, onion, and rice to a fryer
 
