@@ -1,5 +1,44 @@
 # Chef's Dream Changelog
 
+## v1.4: The Breakfast and Burgers Update
+
+5/25/2024
+
+- Added 34 new foods and 2 new drinks!
+
+- Added the pancake, chocolate pancake, sweet berry pancake, hash brown, waffle, and French toast
+
+- Added bacon, which can be obtained by putting porkchop on a preparation board and right-clicking it with salt
+
+- Added six different types of omelette
+
+- Added the boiled egg, scrambled egg, and bacon and eggs
+
+- Added the ability to cook bacon and sausage on the fryer or the grill
+
+- Added five flavors of yogurt, which can all be made with a barrel
+
+- Added eight different types of burgers
+    - The Hamburger and the Cheeseburger have been renamed to the Deluxe Hamburger and the Deluxe Cheeseburger, respectively
+
+- Added the BLT Sandwich and the Kimchi Cheese Sandwich
+
+- Added the bacon pizza
+
+- Added the mocha and cappuccino
+
+- Added the orange donut
+
+- Completely revamped the in-game cookbooks; they now include recipes for all custom foods in the game and have tables of contents
+
+- Added three new advancements
+
+## v1.3.1
+
+5/22/2024
+
+- Fixed BUG 1 and BUG 2
+
 ## v1.3: The Sandwich Update
 
 5/18/2024
