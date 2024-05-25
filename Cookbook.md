@@ -6,6 +6,18 @@ Everything is in alphabetical order.
 
 **Bagel** (6 Hunger): Add 1 sugar and dough to a fryer
 
+**Bacon** (3 Hunger): Put a porkchop on a preparation board and right-click on it with salt
+
+**Bacon and Eggs** (15 Hunger): Add egg, salt, and bacon to a fryer
+
+**Bacon and Sausage Omelette** (20 Hunger): Add salt, sausage, bacon, and two eggs to a fryer
+
+**Bacon Cheeseburger** (1 Minute Saturation): Make a sandwich with steak, tomato, lettuce, cheese, and cooked bacon
+
+**Bacon Hamburger** (30s Saturation): Make a sandwich with steak, tomato, lettuce, and cooked bacon
+
+**Bacon Pizza** (20 Hunger): Add dough, tomato, cheese, and bacon to an oven
+
 **Baked Potatoes** (5 Hunger): Add a potato to an oven or a fryer
 
 **Banana** (2 Hunger): Break jungle leaves
@@ -20,6 +32,10 @@ Everything is in alphabetical order.
 
 **Beetroot Soup** (6 Hunger): Add 6 beetroot to a cooking pot
 
+**BLT Sandwich** (18 Hunger): Make a sandwich with tomato, lettuce, and cooked bacon
+
+**Boiled Egg** (3 Hunger): Add egg to a cooking pot
+
 **Bread** (5 Hunger): Add dough to an oven
 
 **Bread Slice** (1 Hunger Each, Makes 5): Put bread on a preparation board and cut it with a sword
@@ -30,11 +46,13 @@ Everything is in alphabetical order.
 
 **Cake**: Add three milk buckets, 1 dough, 1 egg, and 2 sugar to an oven
 
+**Cappuccino** (3 Hunger, 1m Night Vision): Add sugar and cocoa beans to a mixer
+
 **Caramel Donut** (7 Hunger): Add sugar, salt, and dough to a fryer
 
 **Cheese** (2 Hunger): Put salt and milk in a barrel, seal it, and wait 10 minutes
 
-**Cheeseburger** (20 Hunger): Make a sandwich with steak, tomato, lettuce, and cheese
+**Cheeseburger** (14 Hunger): Make a sandwich with steak and cheese
 
 **Cheese Pizza** (12 Hunger): Add dough, tomato, and cheese to an oven
 
@@ -60,6 +78,8 @@ Everything is in alphabetical order.
 
 **Chocolate Ice Cream** (7 Hunger): Add sugar and chocolate to an ice cream machine
 
+**Chocolate Pancake** (12 Hunger): Add egg, sugar, dough, and chocolate to a fryer
+
 **Cod Roll** (12 Hunger): Make sushi with cod
 
 **Cod Stew** (16 Hunger): Add potato, egg, cod, and tomato to a cooking pot
@@ -67,6 +87,8 @@ Everything is in alphabetical order.
 **Coffee** (1 Hunger, 1m Night Vision): Add cocoa beans to a mixer
 
 **Coffee Ice Cream** (5 Hunger): Add sugar and cocoa beans to an ice cream machine
+
+**Cooked Bacon** (10 Hunger): Grill a bacon or add bacon to a fryer
 
 **Cooked Chicken** (6 Hunger): Grill a chicken
 
@@ -79,6 +101,8 @@ Everything is in alphabetical order.
 **Cooked Rabbit** (5 Hunger): Grill a rabbit
 
 **Cooked Salmon** (6 Hunger): Grill salmon
+
+**Cooked Sausage** (8 Hunger): Grill sausage or add sausage to a fryer
 
 **Cookies** (2 Hunger Each, Makes 8): Add dough and chocolate to an oven
 
@@ -94,6 +118,14 @@ Everything is in alphabetical order.
 
 **Curry Wings** (12 Hunger): Add chicken, salt, flour, and curry powder to a fryer
 
+**Deluxe Cheeseburger** (20 Hunger): Make a sandwich with steak, tomato, lettuce, and cheese
+
+**Deluxe Hamburger** (16 Hunger): Make a sandwich with steak, tomato, and lettuce
+
+**Double Cheeseburger** (1 Minute Saturation): Make a sandwich with tomato, lettuce, two cheese, and two steaks
+
+**Double Hamburger** (30s Saturation): Make a sandwich with tomato, lettuce, and two steaks
+
 **Dough**: Put flour on a preparation board and splash it with a water bottle
 
 **Dried Kelp**: Grill kelp
@@ -105,6 +137,8 @@ Everything is in alphabetical order.
 **Flour**: Grind wheat
 
 **French Fries** (6 Hunger): Add potato and salt to a fryer
+
+**French Toast** (11 Hunger): Add bread, egg, and sugar to a fryer
 
 **Fried Egg** (4 Hunger): Add egg and salt to a fryer
 
@@ -120,19 +154,23 @@ Everything is in alphabetical order.
 
 **Glow Berry Ice Cream** (6 Hunger, 10s Glowing): Add glow berries and sugar to an ice cream machine
 
+**Glow Berry Yogurt** (5 Hunger, 10s Glowing): Put glow berries and milk in a barrel, seal it, and wait 3 minutes
+
 **Grilled Chicken Sandwich** (19 Hunger): Make a sandwich with cooked chicken, tomato, lettuce, and onion
 
 **Grilled Salmon** (1 Minute Saturation): Add potato, salmon, salt, lettuce, onion, garlic, and lemon to a fryer
 
 **Ham** (3 Hunger): Put a porkchop on a preparation board and cut it with a sword
 
-**Hamburger** (18 Hunger): Make a sandwich with steak, tomato, and lettuce
+**Hamburger** (11 Hunger): Make a sandwich with steak
 
 **Ham Pizza** (20 Hunger): Put dough, ham, tomato, and cheese to an oven
 
 **Ham Roll** (17 Hunger): Make sushi with ham and carrot
 
 **Ham Sandwich** (14 Hunger): Make a sandwich with ham and cheese
+
+**Hash Brown** (9 Hunger): Add potato, salt, and flour to a fryer
 
 **Honey Cookie** (2 Hunger Each, Makes 6): Add egg, sugar, honey, and dough to an oven
 
@@ -152,6 +190,8 @@ Everything is in alphabetical order.
 
 **Kimchi** (6 Hunger): Put salt, lettuce, paprika, and garlic in a barrel; seal it; and wait 20 minutes
 
+**Kimchi Cheese Sandwich** (12 Hunger): Make a sandwich with cheese and kimchi
+
 **Korean Curry Rice** (1 Minute Saturation): Add potato, carrot, porkchop, salt, curry powder, onion, and rice to a cooking pot
 
 **Lemon** (2 Hunger): Break birch leaves
@@ -164,11 +204,19 @@ Everything is in alphabetical order.
 
 **Lemon Pepper Wings** (14 Hunger): Add chicken, salt, flour, and lemon to a fryer
 
+**Lemon Yogurt** (6 Hunger): Put lemon and milk in a barrel, seal it, and wait 3 minutes
+
 **Lettuce** (2 Hunger): Touch, I mean, Break grass
 
 **Melon Ice Cream** (6 Hunger): Add melon and sugar to an ice cream machine
 
 **Melon Juice** (4 Hunger, 10s Absorption I): Add melon and sugar to a mixer
+
+**Mocha** (4 Hunger, 1m Night Vision): Add chocolate and cocoa beans to a mixer
+
+**Mushroom Burger** (20 Hunger): Make a sandwich with mushroom, steak, tomato, and lettuce
+
+**Mushroom Omelette** (14 Hunger): Add mushroom, salt, cheese, and two eggs to a fryer
 
 **Mushroom Pizza** (14 Hunger): Add mushroom, dough, tomato, and cheese to an oven
 
@@ -180,7 +228,11 @@ Everything is in alphabetical order.
 
 **Noodles**: Put dough on a preparation board and cut it with a sword
 
+**Omelette** (8 Hunger): Add salt and two eggs to a fryer
+
 **Onion** (2 Hunger): Break grass
+
+**Onion and Cheese Omelette** (14 Hunger): Add salt, onion, cheese, and two eggs to a fryer
 
 **Onion Pizza** (14 Hunger): Add dough, tomato, onion, and cheese to an oven
 
@@ -190,9 +242,15 @@ Everything is in alphabetical order.
 
 **Orange Bar** (12 Hunger): Add egg, sugar, dough, and orange to an oven
 
+**Orange Donut** (8 Hunger): Add sugar, dough, and orange to a fryer
+
 **Orange Ice Cream** (8 Hunger): Add sugar and orange to an ice cream machine
 
 **Orange Juice** (4 Hunger, 10s Night Vision): Add sugar and orange to a mixer
+
+**Orange Yogurt** (6 Hunger): Put milk and orange in a barrel, seal it, and wait 3 minutes
+
+**Pancake** (9 Hunger): Add egg, sugar, and dough to a fryer
 
 **Paprika**: Grind nether wart or crimson roots
 
@@ -220,6 +278,8 @@ Everything is in alphabetical order.
 
 **Sausage Pizza** (20 Hunger): Add dough, sausage, tomato, and cheese to an oven
 
+**Scrambled Eggs** (5 Hunger): Add an egg and two salt to a fryer
+
 **Snickerdoodle** (2 Hunger Each, Makes 6): Add egg, sugar, salt, and dough to an oven
 
 **Spaghetti with Meatballs** (16 Hunger): Add beef, salt, noodles, and tomato to a cooking pot
@@ -231,6 +291,8 @@ Everything is in alphabetical order.
 **Steak** (8 Hunger): Grill beef
 
 **Steak and Potatoes** (1 Minute Saturation): Add potato, beef, salt, onion, garlic, rice, and paprika to a fryer
+
+**Steak Omelette** (16 Hunger): Add beef, salt, and two eggs to a fryer
 
 **Steamed Egg** (4 Hunger): Add egg and salt to a cooking pot
 
@@ -244,7 +306,13 @@ Everything is in alphabetical order.
 
 **Sweet Berry Ice Cream** (6 Hunger): Add sugar and sweet berries to an ice cream machine
 
+**Sweet Berry Pancake** (11 Hunger): Add egg, sugar, dough, and sweet berries to a fryer
+
+**Sweet Berry Yogurt** (5 Hunger): Put milk and sweet berries in a barrel, seal it, and wait 3 minutes
+
 **Sweet Chili Wings** (16 Hunger): Add chicken, sugar, salt, flour, and paprika to a fryer
+
+**Texas Burger** (30s Saturation): Make a sandwich with steak, tomato, lettuce, onion, and cheese
 
 **Tomato** (2 Hunger): Break ferns
 
@@ -258,6 +326,12 @@ Everything is in alphabetical order.
 
 **Vegetable Cheese Sandwich** (12 Hunger): Make a sandwich with tomato, onion, and cheese
 
+**Vegetable Omelette** (16 Hunger): Add salt, tomato, lettuce, onion, and two eggs to a fryer
+
 **Vegetable Roll** (12 Hunger): Make sushi with carrot and lettuce
 
 **Vegetable Sandwich** (12 Hunger): Make a sandwich with carrot, tomato, lettuce, and onion
+
+**Waffle** (5 Hunger): Grill dough
+
+**Yogurt** (2 Hunger): Put milk in a barrel, seal it, and wait 3 minutes
