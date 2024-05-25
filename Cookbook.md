@@ -1,5 +1,7 @@
 Everything is in alphabetical order.
 
+Some foods here will be released in v1.4; if they don't work, this is most likely the reason.
+
 **Apple Ice Cream** (8 Hunger): Add apple and sugar to an ice cream machine
 
 **Apple Juice** (4 Hunger, 10s Jump Boost I): Add sugar and apple to a mixer
