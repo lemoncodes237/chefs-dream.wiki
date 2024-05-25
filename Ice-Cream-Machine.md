@@ -4,7 +4,7 @@ You can add ingredients into an ice cream machine by right clicking on it with t
 
 Once you're done adding ingredients, you can right click on the machine with a **bowl** to make ice cream. 
 
-As there is no cookbook in the game for the ice cream machine, all the recipes are listed here:
+All ice cream recipes are listed here:
 
 - **Vanilla Ice Cream** (6 Hunger): Sugar x2
 
