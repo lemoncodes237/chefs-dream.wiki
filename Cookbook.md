@@ -82,6 +82,8 @@ Some foods here will be released in v1.4; if they don't work, this is most likel
 
 **Chocolate Pancake** (12 Hunger): Add egg, sugar, dough, and chocolate to a fryer
 
+**Chorus Fruit Ice Cream** (8 Hunger): Add chorus fruit and sugar to an ice cream machine
+
 **Cod Roll** (12 Hunger): Make sushi with cod
 
 **Cod Stew** (16 Hunger): Add potato, egg, cod, and tomato to a cooking pot
