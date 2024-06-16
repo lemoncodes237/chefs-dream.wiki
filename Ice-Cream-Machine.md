@@ -26,4 +26,6 @@ All ice cream recipes are listed here:
 
 - **Coffee Ice Cream** (5 Hunger): Sugar, Cocoa Beans
 
+- **Chorus Fruit Ice Cream** (8 Hunger): Chorus Fruit, Sugar
+
 - **Neapolitan Ice Cream** (12 Hunger): Sugar x2, Sweet Berries, Chocolate
