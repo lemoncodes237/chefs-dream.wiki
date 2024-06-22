@@ -1,5 +1,45 @@
 # Chef's Dream Changelog
 
+## v2.1: The Asian Foods Update
+
+6/22/2024
+
+- Added 50 new foods, most of them being Asian foods
+
+    - Added beans, which are dropped from grass
+
+    - Added tofu, soy sauce, and gochujang, which are made from barrels
+
+    - Added fried rice, dumplings, and steamed tofu
+
+    - Added 11 Korean foods, 10 Chinese foods, 7 Japanese foods, 10 Indian foods, 5 Vietnamese foods, and 3 Thai foods
+
+    - One of the Chinese foods, the Fortune Cookie, will give a random fortune every time it is eaten. There are currently 10 fortunes
+
+- Added a new advancement for eating a fortune cookie
+
+- The message on `/reload` now displays the correct version
+
+- Plates no longer become dirty.
+
+## v2.0
+
+6/13/2024
+
+- Now compatible with 1.21
+
+- Made a legacy version for 1.20.5 and 1.20.6
+
+- Fixed a misspelling in the in-game cookbook
+
+- Doubled drop rates for onions and lettuce from grasses
+
+- Increased drop rates for lemons, bananas, and oranges
+
+- Tall grasses and tall ferns now drop custom vegetables
+
+- Added chorus fruit ice cream
+
 ## v1.4.1
 
 6/1/2024
