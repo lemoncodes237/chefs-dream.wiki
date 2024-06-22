@@ -1,5 +1,7 @@
 Everything is in alphabetical order.
 
+**Amritsari Kulcha** (14 Hunger): Add potato, salt, dough, onion, and paprika to a fryer
+
 **Apple Ice Cream** (8 Hunger): Add apple and sugar to an ice cream machine
 
 **Apple Juice** (4 Hunger, 10s Jump Boost I): Add sugar and apple to a mixer
@@ -36,6 +38,8 @@ Everything is in alphabetical order.
 
 **Beef Stew** (18 Hunger): Add potato, carrot, beetroot, and beef to a cooking pot
 
+**Beef with Mushrooms** (30s Saturation): Add mushroom, beef, onion, garlic, rice, and soy sauce to a fryer
+
 **Beetroot Soup** (6 Hunger): Add 6 beetroot to a cooking pot
 
 **BLT Sandwich** (18 Hunger): Make a sandwich with tomato, lettuce, and cooked bacon
@@ -49,6 +53,8 @@ Everything is in alphabetical order.
 **Brownies** (14 Hunger): Add egg, sugar, dough, and chocolate to an oven
 
 **Buffalo Wings** (14 Hunger): Add chicken, salt, flour, and paprika to a fryer
+
+**Bulgogi** (1 Minute Saturation): Add mushroom, beef, sugar, salt, onion, garlic, and soy sauce to a fryer
 
 **Cake**: Add three milk buckets, 1 dough, 1 egg, and 2 sugar to an oven
 
@@ -64,15 +70,21 @@ Everything is in alphabetical order.
 
 **Cheese Steak Sandwich** (16 Hunger): Make a sandwich with steak, onion, and cheese
 
+**Chicken Banh Mi** (15 Hunger): Make a sandwich with carrot, cooked chicken, and sea pickle
+
 **Chicken Broth** (8 Hunger): Add chicken and salt to a cooking pot
 
 **Chicken Curry** (14 Hunger): Add chicken, salt, curry powder, and rice to a cooking pot
+
+**Chicken Katsu** (17 Hunger): Add chicken, egg, salt, flour, and rice to a fryer
 
 **Chicken Noodle Soup** (16 Hunger): Add carrot, chicken, noodles, and onion to a cooking pot
 
 **Chicken Pizza** (18 Hunger): Add chicken, dough, tomato, and cheese to an oven
 
 **Chicken Sandwich** (14 Hunger): Make a sandwich with cooked chicken and lettuce
+
+**Chicken Teriyaki** (30s Saturation): Add chicken, sugar, honey, garlic, rice, and soy sauce to a fryer
 
 **Chicken Tikka Masala** (1 Minute Saturation): Add chicken, salt, curry powder, garlic, rice, paprika, and yogurt to a cooking pot
 
@@ -88,7 +100,11 @@ Everything is in alphabetical order.
 
 **Chocolate Pancake** (12 Hunger): Add egg, sugar, dough, and chocolate to a fryer
 
+**Chole Bhature** (1 Minute Saturation): Add salt, dough, curry powder, tomato, onion, garlic, and beans to a fryer
+
 **Chorus Fruit Ice Cream** (8 Hunger): Add chorus fruit and sugar to an ice cream machine
+
+**Chow Mein** (16 Hunger): Add carrot, noodles, lettuce, onion, and soy sauce to a fryer
 
 **Cod Roll** (12 Hunger): Make sushi with cod
 
@@ -132,6 +148,8 @@ Everything is in alphabetical order.
 
 **Deluxe Hamburger** (16 Hunger): Make a sandwich with steak, tomato, and lettuce
 
+**Dosa** (12 Hunger): Add potato, dough, onion, and rice to a fryer
+
 **Double Cheeseburger** (1 Minute Saturation): Make a sandwich with tomato, lettuce, two cheese, and two steaks
 
 **Double Hamburger** (30s Saturation): Make a sandwich with tomato, lettuce, and two steaks
@@ -146,9 +164,13 @@ Everything is in alphabetical order.
 
 **Egg Noodle Soup** (12 Hunger): Add egg, dried kelp, salt, and noodles to a cooking pot
 
+**Egg Roll** (30s Saturation): Add carrot, porkchop, egg, dough, lettuce, and garlic to a fryer
+
 **Egg Sandwich** (8 Hunger): Make a sandwich with fried egg
 
 **Flour**: Grind wheat
+
+**Fortune Cookie** (8 Hunger): Add egg, sugar, and flour to an oven
 
 **French Fries** (6 Hunger): Add potato and salt to a fryer
 
@@ -156,11 +178,15 @@ Everything is in alphabetical order.
 
 **Fried Egg** (4 Hunger): Add egg and salt to a fryer
 
+**Fried Rice** (14 Hunger): Add carrot, onion, rice, beans, and soy sauce to a fryer
+
 **Fruit Punch** (8 Hunger, 10s Speed II): Add apple, melon, sugar, and orange to a mixer
 
 **Garlic** (2 Hunger): Break ferns
 
 **Garnished Hotdog** (20 Hunger): Add bread, sausage, ketchup, and mustard to a fryer
+
+**General Tso's Chicken** (1 Minute Saturation): Add chicken, sugar, flour, garlic, rice, paprika, and soy sauce to a fryer
 
 **Glazed Donut** (7 Hunger): Add 2 sugar and 1 dough to a fryer
 
@@ -173,6 +199,8 @@ Everything is in alphabetical order.
 **Gochujang**: Put salt, rice, and paprika in a barrel, seal it, and wait 10 minutes
 
 **Grilled Chicken Sandwich** (19 Hunger): Make a sandwich with cooked chicken, tomato, lettuce, and onion
+
+**Grilled Pork Banh Mi** (17 Hunger): Make a sandwich with carrot, cooked porkchop, and sea pickle
 
 **Grilled Salmon** (1 Minute Saturation): Add potato, salmon, salt, lettuce, onion, garlic, and lemon to a fryer
 
@@ -200,6 +228,8 @@ Everything is in alphabetical order.
 
 **Hotdog** (16 Hunger): Add bread and sausage to a fryer
 
+**Hotteok** (7 Hunger): Add sugar, honey, and dough to a fryer
+
 **Jelly Donut** (8 Hunger): Add sugar, dough, and sweet berries to a fryer
 
 **Ketchup**: Add sugar and tomato to a mixer
@@ -208,11 +238,15 @@ Everything is in alphabetical order.
 
 **Kimchi Cheese Sandwich** (12 Hunger): Make a sandwich with cheese and kimchi
 
+**Kimchi Jeon** (12 Hunger): Add dough and kimchi to a fryer
+
 **Kimchi Stew** (1 Minute Saturation): Add porkchop, salt, onion, garlic, paprika, kimchi, and tofu to a cooking pot
 
 **Korean Curry Rice** (1 Minute Saturation): Add potato, carrot, porkchop, salt, curry powder, onion, and rice to a cooking pot
 
 **Korean Seaweed Soup** (16 Hunger): Add beef, dried kelp, salt, and garlic to a cooking pot
+
+**Kung Pao Chicken** (1 Minute Saturation): Add chicken, sugar, salt, garlic, rice, paprika, and soy sauce to a fryer
 
 **Lemon** (2 Hunger): Break birch leaves
 
@@ -229,6 +263,8 @@ Everything is in alphabetical order.
 **Lettuce** (2 Hunger): Touch, I mean, Break grass
 
 **Maeuntang** (30s Saturation): Add beetroot, cod, onion, garlic, paprika, and gochujang to a cooking pot
+
+**Mapo Tofu** (30s Saturation): Add potato, porkchop, garlic, paprika, soy sauce, and tofu to a fryer
 
 **Melon Ice Cream** (6 Hunger): Add melon and sugar to an ice cream machine
 
@@ -250,6 +286,8 @@ Everything is in alphabetical order.
 
 **Mutton Masala** (1 Minute Saturation): Add mutton, salt, curry powder, tomato, onion, rice, and yogurt to a cooking pot
 
+**Naan Bread** (15 Hunger): Add egg, sugar, salt, dough, and yogurt to a fryer
+
 **Neapolitan Ice Cream** (12 Hunger): Add sweet berries, chocolate, and two sugar to an ice cream machine
 
 **Noodles**: Put dough on a preparation board and cut it with a sword
@@ -268,6 +306,8 @@ Everything is in alphabetical order.
 
 **Orange Bar** (12 Hunger): Add egg, sugar, dough, and orange to an oven
 
+**Orange Chicken** (1 Minute Saturation): Add chicken, sugar, garlic, rice, paprika, orange, and soy sauce to a fryer
+
 **Orange Donut** (8 Hunger): Add sugar, dough, and orange to a fryer
 
 **Orange Ice Cream** (8 Hunger): Add sugar and orange to an ice cream machine
@@ -278,6 +318,8 @@ Everything is in alphabetical order.
 
 **Pad See Ew** (1 Minute Saturation): Add chicken, egg, sugar, noodles, lettuce, garlic, and soy sauce to a cooking pot
 
+**Pad Thai** (15 Hunger): Add egg, sugar, salt, noodles, and soy sauce to a fryer
+
 **Palak Paneer** (1 Minute Saturation): Add curry powder, tomato, lettuce, onion, garlic, paprika, and cheese to a cooking pot
 
 **Pancake** (9 Hunger): Add egg, sugar, and dough to a fryer
@@ -287,6 +329,8 @@ Everything is in alphabetical order.
 **Pepperoni Pizza** (20 Hunger): Add porkchop, dough, tomato, and cheese to an oven
 
 **Philly Roll** (20 Hunger): Make sushi with salmon, cream cheese, and sea pickle
+
+**Pork Katsu** (19 Hunger): Add porkchop, egg, salt, flour, and rice to a fryer
 
 **Pumpkin Pie** (8 Hunger): Add pumpkin, sugar, and dough to an oven
 
@@ -324,9 +368,13 @@ Everything is in alphabetical order.
 
 **Spaghetti with Meatballs** (16 Hunger): Add beef, salt, noodles, and tomato to a cooking pot
 
+**Spicy Korean BBQ Wings** (20 Hunger): Add chicken, salt, flour, garlic, and gochujang to a fryer
+
 **Spicy Ramen** (8 Hunger): Add salt, noodles, and paprika to a cooking pot
 
 **Spicy Salmon Roll** (18 Hunger): Make sushi with salmon, paprika, and sea pickle
+
+**Spicy Stir-Fried Pork** (1 Minute Saturation): Add porkchop, salt, onion, garlic, paprika, soy sauce, and gochujang to a fryer
 
 **Spring Roll** (11 Hunger): Add carrot, lettuce, rice, and sea pickle to a cooking pot
 
@@ -344,6 +392,8 @@ Everything is in alphabetical order.
 
 **Sugar**: Grind sugar cane
 
+**Sweet and Sour Pork** (1 Minute Saturation): Add porkchop, egg, sugar, salt, onion, rice, and soy sauce to a fryer
+
 **Sweet Berry Banana Smoothie** (6 Hunger, 10s Speed II): Add sugar, sweet berries, and banana to a mixer
 
 **Sweet Berry Cookie** (2 Hunger Each, Makes 6): Add egg, sugar, dough, and sweet berries to an oven
@@ -355,6 +405,12 @@ Everything is in alphabetical order.
 **Sweet Berry Yogurt** (5 Hunger): Put milk and sweet berries in a barrel, seal it, and wait 3 minutes
 
 **Sweet Chili Wings** (16 Hunger): Add chicken, sugar, salt, flour, and paprika to a fryer
+
+**Taiyaki** (12 Hunger): Add egg, sugar, dough, and beans to an oven
+
+**Tandoori Wings** (1 Minute Saturation): Add chicken, salt, flour, curry powder, garlic, paprika, and yogurt to a fryer
+
+**Teriyaki Wings** (20 Hunger): Add chicken, sugar, salt, flour, and soy sauce to a fryer
 
 **Texas Burger** (30s Saturation): Make a sandwich with steak, tomato, lettuce, onion, and cheese
 
