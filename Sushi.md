@@ -4,24 +4,4 @@ After putting dried kelp and steamed rice on the preparation board, you can put 
 
 Note that unlike other recipes, you can usually add extra ingredients to the sushi without it becoming invalid. (For example, making sushi with cod and lettuce results in a cod roll instead of a default sushi.)
 
-All the sushi recipes are listed below:
-
-- **Cod Roll** (12 Hunger): Cod
-
-- **Salmon Roll** (14 Hunger): Salmon
-
-- **Tropical Fish Roll** (12 Hunger): Tropical Fish
-
-- **Triple Fish Roll** (20 Hunger): Cod, Salmon, Tropical Fish
-
-- **Spicy Salmon Roll** (18 Hunger): Salmon, Lettuce, Paprika
-
-- **Vegetable Roll** (12 Hunger): Carrot, Lettuce
-
-- **C Roll** (15 Hunger): Cod, Carrot
-
-- **Philly Roll** (20 Hunger): Salmon, Cream Cheese, Lettuce
-
-- **Tropical Cream Roll** (15 Hunger): Tropical Fish, Cream Cheese
-
-- **Ham Roll** (17 Hunger): Ham, Carrot
+For all sushi recipes as well as all other recipes, please look at the [Cookbook](https://github.com/lemoncodes237/chefs-dream/wiki/Cookbook).
