@@ -28,6 +28,12 @@ Everything is in alphabetical order.
 
 **BBQ Wings** (20 Hunger): Add chicken, sugar, salt, flour, ketchup, and mustard to a fryer
 
+**Beans** (2 Hunger): Break grass
+
+**Beef Curry** (16 Hunger): Add beef, salt, curry powder, and rice to a cooking pot
+
+**Beef Pho** (17 Hunger): Add beef, salt, onion, garlic, and rice to a cooking pot
+
 **Beef Stew** (18 Hunger): Add potato, carrot, beetroot, and beef to a cooking pot
 
 **Beetroot Soup** (6 Hunger): Add 6 beetroot to a cooking pot
@@ -67,6 +73,8 @@ Everything is in alphabetical order.
 **Chicken Pizza** (18 Hunger): Add chicken, dough, tomato, and cheese to an oven
 
 **Chicken Sandwich** (14 Hunger): Make a sandwich with cooked chicken and lettuce
+
+**Chicken Tikka Masala** (1 Minute Saturation): Add chicken, salt, curry powder, garlic, rice, paprika, and yogurt to a cooking pot
 
 **Chicken Wings** (12 Hunger): Add chicken, salt, and flour to a fryer
 
@@ -132,6 +140,10 @@ Everything is in alphabetical order.
 
 **Dried Kelp**: Grill kelp
 
+**Dumplings** (16 Hunger): Add porkchop, dough, and onion to a cooking pot
+
+**Egg Drop Soup** (7 Hunger): Add egg, salt, and curry powder to a cooking pot
+
 **Egg Noodle Soup** (12 Hunger): Add egg, dried kelp, salt, and noodles to a cooking pot
 
 **Egg Sandwich** (8 Hunger): Make a sandwich with fried egg
@@ -157,6 +169,8 @@ Everything is in alphabetical order.
 **Glow Berry Ice Cream** (6 Hunger, 10s Glowing): Add glow berries and sugar to an ice cream machine
 
 **Glow Berry Yogurt** (5 Hunger, 10s Glowing): Put glow berries and milk in a barrel, seal it, and wait 3 minutes
+
+**Gochujang**: Put salt, rice, and paprika in a barrel, seal it, and wait 10 minutes
 
 **Grilled Chicken Sandwich** (19 Hunger): Make a sandwich with cooked chicken, tomato, lettuce, and onion
 
@@ -194,7 +208,11 @@ Everything is in alphabetical order.
 
 **Kimchi Cheese Sandwich** (12 Hunger): Make a sandwich with cheese and kimchi
 
+**Kimchi Stew** (1 Minute Saturation): Add porkchop, salt, onion, garlic, paprika, kimchi, and tofu to a cooking pot
+
 **Korean Curry Rice** (1 Minute Saturation): Add potato, carrot, porkchop, salt, curry powder, onion, and rice to a cooking pot
+
+**Korean Seaweed Soup** (16 Hunger): Add beef, dried kelp, salt, and garlic to a cooking pot
 
 **Lemon** (2 Hunger): Break birch leaves
 
@@ -210,9 +228,13 @@ Everything is in alphabetical order.
 
 **Lettuce** (2 Hunger): Touch, I mean, Break grass
 
+**Maeuntang** (30s Saturation): Add beetroot, cod, onion, garlic, paprika, and gochujang to a cooking pot
+
 **Melon Ice Cream** (6 Hunger): Add melon and sugar to an ice cream machine
 
 **Melon Juice** (4 Hunger, 10s Absorption I): Add melon and sugar to a mixer
+
+**Miso Soup** (10 Hunger): Add dried kelp, salt, beans, and tofu to a cooking pot
 
 **Mocha** (4 Hunger, 1m Night Vision): Add chocolate and cocoa beans to a mixer
 
@@ -225,6 +247,8 @@ Everything is in alphabetical order.
 **Mushroom Stew** (6 Hunger): Add 2 mushrooms to a cooking pot
 
 **Mustard**: Add salt and lemon to a mixer
+
+**Mutton Masala** (1 Minute Saturation): Add mutton, salt, curry powder, tomato, onion, rice, and yogurt to a cooking pot
 
 **Neapolitan Ice Cream** (12 Hunger): Add sweet berries, chocolate, and two sugar to an ice cream machine
 
@@ -252,6 +276,10 @@ Everything is in alphabetical order.
 
 **Orange Yogurt** (6 Hunger): Put milk and orange in a barrel, seal it, and wait 3 minutes
 
+**Pad See Ew** (1 Minute Saturation): Add chicken, egg, sugar, noodles, lettuce, garlic, and soy sauce to a cooking pot
+
+**Palak Paneer** (1 Minute Saturation): Add curry powder, tomato, lettuce, onion, garlic, paprika, and cheese to a cooking pot
+
 **Pancake** (9 Hunger): Add egg, sugar, and dough to a fryer
 
 **Paprika**: Grind nether wart or crimson roots
@@ -265,6 +293,8 @@ Everything is in alphabetical order.
 **Pumpkin Soup** (7 Hunger): Add garlic and pumpkin to a cooking pot.
 
 **Ramen** (6 Hunger): Add salt and noodles to a cooking pot
+
+**Red Curry** (30s Saturation): Add chicken, salt, curry powder, garlic, rice, and paprika to a cooking pot
 
 **Rice**: Grind beetroot seeds
 
@@ -282,13 +312,23 @@ Everything is in alphabetical order.
 
 **Scrambled Eggs** (5 Hunger): Add an egg and two salt to a fryer
 
+**Shahi Paneer** (1 Minute Saturation): Add salt, curry powder, onion, garlic, paprika, cheese, and yogurt to a cooking pot
+
+**Shio Ramen** (12 Hunger): Add chicken, salt, and noodles to a cooking pot
+
 **Snickerdoodle** (2 Hunger Each, Makes 6): Add egg, sugar, salt, and dough to an oven
+
+**Soft Tofu Stew** (1 Minute Saturation): Add mushroom, sugar, salt, garlic, paprika, soy sauce, and tofu to a cooking pot
+
+**Soy Sauce**: Put salt and beans in a barrel, seal it, and wait 10 minutes
 
 **Spaghetti with Meatballs** (16 Hunger): Add beef, salt, noodles, and tomato to a cooking pot
 
 **Spicy Ramen** (8 Hunger): Add salt, noodles, and paprika to a cooking pot
 
 **Spicy Salmon Roll** (18 Hunger): Make sushi with salmon, paprika, and sea pickle
+
+**Spring Roll** (11 Hunger): Add carrot, lettuce, rice, and sea pickle to a cooking pot
 
 **Steak** (8 Hunger): Grill beef
 
@@ -299,6 +339,8 @@ Everything is in alphabetical order.
 **Steamed Egg** (4 Hunger): Add egg and salt to a cooking pot
 
 **Steamed Rice** (3 Hunger): Add rice to a cooking pot
+
+**Steamed Tofu** (3 Hunger): Add tofu to a cooking pot
 
 **Sugar**: Grind sugar cane
 
@@ -316,6 +358,8 @@ Everything is in alphabetical order.
 
 **Texas Burger** (30s Saturation): Make a sandwich with steak, tomato, lettuce, onion, and cheese
 
+**Tofu**: Put beans in a barrel, seal it, and wait 10 minutes
+
 **Tomato** (2 Hunger): Break ferns
 
 **Triple Fish Roll** (20 Hunger): Make sushi with cod, salmon, and tropical fish
@@ -324,11 +368,15 @@ Everything is in alphabetical order.
 
 **Tropical Fish Roll** (12 Hunger): Make sushi with tropical fish
 
+**Tteokbokki** (14 Hunger): Add salt, rice, paprika, soy sauce, and gochujang to a cooking pot
+
 **Vanilla Ice Cream** (6 Hunger): Add two sugar to an ice cream machine
 
 **Vegetable Cheese Sandwich** (12 Hunger): Make a sandwich with tomato, onion, and cheese
 
 **Vegetable Omelette** (16 Hunger): Add salt, tomato, lettuce, onion, and two eggs to a fryer
+
+**Vegetable Pho** (14 Hunger): Add carrot, salt, onion, garlic, and rice to a cooking pot
 
 **Vegetable Roll** (12 Hunger): Make sushi with carrot and lettuce
 
@@ -337,3 +385,5 @@ Everything is in alphabetical order.
 **Waffle** (5 Hunger): Grill dough
 
 **Yogurt** (2 Hunger): Put milk in a barrel, seal it, and wait 3 minutes
+
+**Yukgaejang** (1 Minute Saturation): Add mushroom, beef, salt, onion, garlic, paprika, and soy sauce to a cooking pot
