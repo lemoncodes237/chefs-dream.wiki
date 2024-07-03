@@ -1,3 +1,3 @@
-A plate can be created by crouch right clicking with a Cooking Station Maker while standing directly in front of an iron trapdoor and looking at it.
+A plate can be created by crouch right clicking with a Cooking Station Maker while standing directly in front of an iron pressure plate and looking at it.
 
-A plate is simply used to display food. You can pick up the food on a plate by right clicking on it with an empty hand. However, this will cause the plate to get dirty, and you must clean it using a water bottle or a sponge before you can use it again.
+A plate is simply used to display food. You can place down a food on the plate by right clicking on it with the food in your mainhand. You can pick up the food on a plate by right clicking on it with an empty hand.
