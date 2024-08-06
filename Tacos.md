@@ -1,0 +1,3 @@
+Tacos can be made through the preparation board. To start making tacos, first make tortillas by cooking a dough on the fryer. Then, right click on a preparation board with a tortilla. Afterwards, you can put up to five ingredients in your taco. Once you are done, **left click** on the tortilla with an **empty hand** to get your taco. After making a taco, you can go back to using your preparation board as usual.
+
+For all taco recipes as well as all other recipes, please look at the [Cookbook](https://github.com/lemoncodes237/chefs-dream/wiki/Cookbook).
