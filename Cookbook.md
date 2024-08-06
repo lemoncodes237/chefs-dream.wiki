@@ -38,7 +38,11 @@ Everything is in alphabetical order.
 
 **Beef Stew** (18 Hunger): Add potato, carrot, beetroot, and beef to a cooking pot
 
+**Beef Taco** (18 Hunger): Make a taco with steak, tomato, lettuce, and cheese
+
 **Beef with Mushrooms** (30s Saturation): Add mushroom, beef, onion, garlic, rice, and soy sauce to a fryer
+
+**Beefy Rice Taco** (20 Hunger): Make a taco with steak, lettuce, onion, rice, and beans
 
 **Beetroot Soup** (6 Hunger): Add 6 beetroot to a cooking pot
 
@@ -62,6 +66,8 @@ Everything is in alphabetical order.
 
 **Caramel Donut** (7 Hunger): Add sugar, salt, and dough to a fryer
 
+**Carne Asada Taco** (20 Hunger): Make a taco with steak, tomato, lettuce, onion, and cheese
+
 **Cheese** (2 Hunger): Put salt and milk in a barrel, seal it, and wait 10 minutes
 
 **Cheeseburger** (14 Hunger): Make a sandwich with steak and cheese
@@ -83,6 +89,8 @@ Everything is in alphabetical order.
 **Chicken Pizza** (18 Hunger): Add chicken, dough, tomato, and cheese to an oven
 
 **Chicken Sandwich** (14 Hunger): Make a sandwich with cooked chicken and lettuce
+
+**Chicken Taco** (14 Hunger): Make a taco with cooked chicken, tomato, and lettuce
 
 **Chicken Teriyaki** (30s Saturation): Add chicken, sugar, honey, garlic, rice, and soy sauce to a fryer
 
@@ -270,6 +278,8 @@ Everything is in alphabetical order.
 
 **Melon Juice** (4 Hunger, 10s Absorption I): Add melon and sugar to a mixer
 
+**Mighty Rabbit Taco** (20 Hunger): Make a taco with carrot, cooked rabbit, tomato, lettuce, and onion
+
 **Miso Soup** (10 Hunger): Add dried kelp, salt, beans, and tofu to a cooking pot
 
 **Mocha** (4 Hunger, 1m Night Vision): Add chocolate and cocoa beans to a mixer
@@ -331,6 +341,8 @@ Everything is in alphabetical order.
 **Philly Roll** (20 Hunger): Make sushi with salmon, cream cheese, and sea pickle
 
 **Pork Katsu** (19 Hunger): Add porkchop, egg, salt, flour, and rice to a fryer
+
+**Pork Taco** (16 Hunger): Make a taco with cooked porkchop, tomato, and lettuce
 
 **Pumpkin Pie** (8 Hunger): Add pumpkin, sugar, and dough to an oven
 
@@ -437,6 +449,8 @@ Everything is in alphabetical order.
 **Vegetable Roll** (12 Hunger): Make sushi with carrot and lettuce
 
 **Vegetable Sandwich** (12 Hunger): Make a sandwich with carrot, tomato, lettuce, and onion
+
+**Vegetable Taco** (14 Hunger): Make a taco with tomato, lettuce, onion, rice, and beans
 
 **Waffle** (5 Hunger): Grill dough
 
