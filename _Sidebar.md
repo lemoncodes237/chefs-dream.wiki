@@ -38,6 +38,8 @@
 
 [Sandwiches](https://github.com/lemoncodes237/chefs-dream/wiki/Sandwiches)
 
+[Tacos](https://github.com/lemoncodes237/chefs-dream/wiki/Tacos)
+
 ## Ingredients
 
 [Fruits and Vegetables](https://github.com/lemoncodes237/chefs-dream/wiki/Fruits-and-Vegetables)
