@@ -28,6 +28,10 @@ Everything is in alphabetical order.
 
 **Banana Ice Cream** (8 Hunger): Add sugar and banana to an ice cream machine
 
+**Banana Milk** (7 Hunger, 10s Haste I, 10s Strength I): Add sugar, banana, and milk to a mixer
+
+**Banana Milkshake** (12 Hunger, 10s Speed II): Add banana, milk, and vanilla ice cream to a mixer
+
 **BBQ Wings** (20 Hunger): Add chicken, sugar, salt, flour, ketchup, and mustard to a fryer
 
 **Beans** (2 Hunger): Break grass
@@ -44,9 +48,17 @@ Everything is in alphabetical order.
 
 **Beefy Rice Taco** (20 Hunger): Make a taco with steak, lettuce, onion, rice, and beans
 
+**Beer** (2 Hunger, 10s Nausea I): Add water and wheat to a barrel, seal it, and wait 10 minutes
+
 **Beetroot Soup** (6 Hunger): Add 6 beetroot to a cooking pot
 
+**Berry Glazed Ice Cream** (8 Hunger): Add glow berries, sugar, and sweet berries to an ice cream machine
+
 **BLT Sandwich** (18 Hunger): Make a sandwich with tomato, lettuce, and cooked bacon
+
+**Boba**: Grind saplings
+
+**Boba Milk Tea** (8 Hunger, 10s Strength I): Add sugar, milk, boba, and leaves to a mixer
 
 **Boiled Egg** (3 Hunger): Add egg to a cooking pot
 
@@ -102,17 +114,27 @@ Everything is in alphabetical order.
 
 **Chocolate** (3 Hunger): Put sugar, milk, and cocoa beans in a barrel, seal it, and wait 5 minutes
 
+**Chocolate Bubble Tea** (10 Hunger, 10s Fire Resistance): Add sugar, chocolate, boba, and leaves to a mixer
+
 **Chocolate Donut** (8 Hunger): Add sugar, dough, and chocolate to a fryer
 
 **Chocolate Ice Cream** (7 Hunger): Add sugar and chocolate to an ice cream machine
+
+**Chocolate Milk** (6 Hunger, 10s Fire Resistance, 10s Strength I): Add chocolate and milk to a mixer
+
+**Chocolate Milkshake** (12 Hunger, 10s Speed II): Add chocolate, milk, vanilla ice cream to a mixer
 
 **Chocolate Pancake** (12 Hunger): Add egg, sugar, dough, and chocolate to a fryer
 
 **Chole Bhature** (1 Minute Saturation): Add salt, dough, curry powder, tomato, onion, garlic, and beans to a fryer
 
+**Chorus Fruit Bubble Tea** (10 Hunger, 10s Levitation I): Add chorus fruit, sugar, boba, and leaves to a mixer
+
 **Chorus Fruit Ice Cream** (8 Hunger): Add chorus fruit and sugar to an ice cream machine
 
 **Chow Mein** (16 Hunger): Add carrot, noodles, lettuce, onion, and soy sauce to a fryer
+
+**Citron Tea** (6 Hunger, 10s Resistance I): Add sugar, lemon, and leaves to a mixer
 
 **Cod Roll** (12 Hunger): Make sushi with cod
 
@@ -198,6 +220,8 @@ Everything is in alphabetical order.
 
 **Glazed Donut** (7 Hunger): Add 2 sugar and 1 dough to a fryer
 
+**Glow Berry Bubble Tea** (9 Hunger, 10s Absorption I, 10s Glowing): Add glow berries, sugar, boba, and leaves to a mixer
+
 **Glow Berry Delight** (8 Hunger, 10s Absorption II, 10s Glowing): Add glow berries, sugar, sweet berries, and lemon to a mixer
 
 **Glow Berry Ice Cream** (6 Hunger, 10s Glowing): Add glow berries and sugar to an ice cream machine
@@ -256,7 +280,11 @@ Everything is in alphabetical order.
 
 **Kung Pao Chicken** (1 Minute Saturation): Add chicken, sugar, salt, garlic, rice, paprika, and soy sauce to a fryer
 
+**Lassi** (4 Hunger, 10s Slow Falling I): Add sugar and yogurt to a mixer
+
 **Lemon** (2 Hunger): Break birch leaves
+
+**Lemon Bubble Tea** (10 Hunger, 10s Speed I): Add sugar, lemon, boba, and leaves to a mixer
 
 **Lemonade** (4 Hunger, 10s Speed I): Add sugar and lemon to a mixer
 
@@ -272,7 +300,27 @@ Everything is in alphabetical order.
 
 **Maeuntang** (30s Saturation): Add beetroot, cod, onion, garlic, paprika, and gochujang to a cooking pot
 
+**Mango** (2 Hunger): Break dark oak leaves
+
+**Mango Bubble Tea** (10 Hunger, 10s Regeneration I): Add sugar, mango, boba, and leaves to a mixer
+
+**Mango Cod Roll** (20 Hunger): Make sushi with cod, sea pickle, and mango
+
+**Mango Habanero Taco** (18 Hunger): Make a taco with cooked chicken, tomato, lettuce, and mango
+
+**Mango Ice Cream** (8 Hunger): Add sugar and mango to an ice cream machine
+
+**Mango Lassi** (6 Hunger, 10s Slow Falling I, 10s Regeneration I): Add sugar, yogurt, and mango to a mixer
+
+**Mango Lemonade** (8 Hunger, 10s Speed I, 10s Regeneration I): Add sugar, lemon, and mango to a mixer
+
+**Mango Smoothie** (4 Hunger, 10s Regeneration I): Add sugar and mango to a mixer
+
+**Mango Sticky Rice** (8 Hunger): Add rice and mango to a cooking pot
+
 **Mapo Tofu** (30s Saturation): Add potato, porkchop, garlic, paprika, soy sauce, and tofu to a fryer
+
+**Meat Stuffed Taco** (2 Min Saturation, 1 Min Slowness II): Make a taco with cooked porkchop, steak, cooked chicken, cooked mutton, and cooked rabbit
 
 **Melon Ice Cream** (6 Hunger): Add melon and sugar to an ice cream machine
 
@@ -358,6 +406,8 @@ Everything is in alphabetical order.
 
 **Roasted Mutton Chops** (1 Minute Saturation): Add potato, beetroot, mushroom, mutton, salt, onion, and rice to a fryer
 
+**Root Beer** (5 Hunger, 10s Jump Boost I): Add sugar, salt, and leaves to a mixer
+
 **Salmon Roll** (14 Hunger): Make sushi with salmon
 
 **Salt**: Grind flint or quartz
@@ -371,6 +421,8 @@ Everything is in alphabetical order.
 **Shahi Paneer** (1 Minute Saturation): Add salt, curry powder, onion, garlic, paprika, cheese, and yogurt to a cooking pot
 
 **Shio Ramen** (12 Hunger): Add chicken, salt, and noodles to a cooking pot
+
+**Sikhye** (4 Hunger, 10s Water Breathing): Add sugar and rice to a mixer
 
 **Snickerdoodle** (2 Hunger Each, Makes 6): Add egg, sugar, salt, and dough to an oven
 
@@ -406,11 +458,19 @@ Everything is in alphabetical order.
 
 **Sweet and Sour Pork** (1 Minute Saturation): Add porkchop, egg, sugar, salt, onion, rice, and soy sauce to a fryer
 
-**Sweet Berry Banana Smoothie** (6 Hunger, 10s Speed II): Add sugar, sweet berries, and banana to a mixer
+**Sweet Berry Banana Smoothie** (6 Hunger, 10s Absorption I, 10s Haste I): Add sugar, sweet berries, and banana to a mixer
+
+**Sweet Berry Bubble Tea** (9 Hunger, 10s Absorption I): Add sugar, sweet berries, boba, and leaves to a mixer
 
 **Sweet Berry Cookie** (2 Hunger Each, Makes 6): Add egg, sugar, dough, and sweet berries to an oven
 
 **Sweet Berry Ice Cream** (6 Hunger): Add sugar and sweet berries to an ice cream machine
+
+**Sweet Berry Lemonade** (6 Hunger, 10s Speed I, 10s Absorption I): Add sugar, sweet berries, and lemon to a mixer
+
+**Sweet Berry Milk** (6 Hunger, 10s Absorption I, 10s Strength I): Add sugar, sweet berries, and milk to a mixer
+
+**Sweet Berry Milkshake** (11 Hunger, 10s Speed II): Add sweet berries, milk, and vanilla ice cream to a mixer
 
 **Sweet Berry Pancake** (11 Hunger): Add egg, sugar, dough, and sweet berries to a fryer
 
@@ -418,9 +478,13 @@ Everything is in alphabetical order.
 
 **Sweet Chili Wings** (16 Hunger): Add chicken, sugar, salt, flour, and paprika to a fryer
 
+**Sweet Tea** (4 Hunger, 10s Resistance I): Add sugar, leaves to a mixer
+
 **Taiyaki** (12 Hunger): Add egg, sugar, dough, and beans to an oven
 
 **Tandoori Wings** (1 Minute Saturation): Add chicken, salt, flour, curry powder, garlic, paprika, and yogurt to a fryer
+
+**Tea** (2 Hunger, 10s Resistance I): Add leaves to a mixer
 
 **Teriyaki Wings** (20 Hunger): Add chicken, sugar, salt, flour, and soy sauce to a fryer
 
@@ -436,9 +500,13 @@ Everything is in alphabetical order.
 
 **Tropical Fish Roll** (12 Hunger): Make sushi with tropical fish
 
+**Tropical Ice Cream** (14 Hunger): Add chorus fruit, sugar, sweet berries, and mango to an ice cream machine
+
 **Tteokbokki** (14 Hunger): Add salt, rice, paprika, soy sauce, and gochujang to a cooking pot
 
 **Vanilla Ice Cream** (6 Hunger): Add two sugar to an ice cream machine
+
+**Vanilla Milkshake** (8 Hunger, 10s Speed II): Add milk and vanilla ice cream to a mixer
 
 **Vegetable Cheese Sandwich** (12 Hunger): Make a sandwich with tomato, onion, and cheese
 
@@ -453,6 +521,10 @@ Everything is in alphabetical order.
 **Vegetable Taco** (14 Hunger): Make a taco with tomato, lettuce, onion, rice, and beans
 
 **Waffle** (5 Hunger): Grill dough
+
+**Waffle Cone** (2 Hunger Each, Makes 2): Put a waffle on a preparation board and cut it with a sword
+
+**Wine** (2 Hunger, 10s Nausea I): Add water and sweet berries to a barrel, seal it, and wait 10 minutes
 
 **Yogurt** (2 Hunger): Put milk in a barrel, seal it, and wait 3 minutes
 
