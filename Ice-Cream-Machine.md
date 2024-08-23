@@ -2,30 +2,4 @@ An ice cream machine can be created by crouch right clicking with a Cooking Stat
 
 You can add ingredients into an ice cream machine by right clicking on it with the ingredient in your hand. In order to make ice cream, you must first add snowballs and milk to the ice cream machine.
 
-Once you're done adding ingredients, you can right click on the machine with a **bowl** to make ice cream. 
-
-All ice cream recipes are listed here:
-
-- **Vanilla Ice Cream** (6 Hunger): Sugar x2
-
-- **Chocolate Ice Cream** (7 Hunger): Sugar, Chocolate
-
-- **Sweet Berry Ice Cream** (6 Hunger): Sugar, Sweet Berries
-
-- **Glow Berry Ice Cream** (6 Hunger, 10s Glowing I): Glow Berries, Sugar
-
-- **Melon Ice Cream** (6 Hunger): Melon Slice, Sugar
-
-- **Apple Ice Cream** (8 Hunger): Apple, Sugar
-
-- **Lemon Ice Cream** (8 Hunger): Sugar, Lemon
-
-- **Banana Ice Cream** (8 Hunger): Sugar, Banana
-
-- **Orange Ice Cream** (8 Hunger): Sugar, Orange
-
-- **Coffee Ice Cream** (5 Hunger): Sugar, Cocoa Beans
-
-- **Chorus Fruit Ice Cream** (8 Hunger): Chorus Fruit, Sugar
-
-- **Neapolitan Ice Cream** (12 Hunger): Sugar x2, Sweet Berries, Chocolate
+Once you're done adding ingredients, you can right click on the machine with a **bowl** or a **waffle cone** to make ice cream. You can make a waffle cone by cutting a waffle on a preparation board using a sword. A waffle can be made by putting dough on a grill.
