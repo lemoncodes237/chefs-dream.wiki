@@ -1,6 +1,6 @@
 ## [Home](https://github.com/lemoncodes237/chefs-dream/wiki)
 
-[Changelog](https://github.com/lemoncodes237/chefs-dream/wiki/Changelog)
+[Changelog](https://github.com/lemoncodes237/chefs-dream/blob/main/CHANGELOG.md)
 
 ## Guides
 
