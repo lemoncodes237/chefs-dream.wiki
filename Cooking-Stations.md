@@ -27,3 +27,5 @@ The cooking stations in the game and their designated block can be found below.
 **[Plate](https://github.com/lemoncodes237/chefs-dream/wiki/Plate)**: Iron Pressure Plate
 
 **[Barrel](https://github.com/lemoncodes237/chefs-dream/wiki/Barrel)**: Barrel (Duh)
+
+**[Ice Cream Machine](https://github.com/lemoncodes237/chefs-dream/wiki/Ice-Cream-Machine)**: Daylight Detector
