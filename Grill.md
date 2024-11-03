@@ -4,4 +4,4 @@ In order to use a grill, a heat source (campfire, fire, or magma block) must be 
 
 You can pick up the food on a grill by right clicking on it with an empty hand.
 
-A grill is only used for vanilla cooking; it acts almost exactly like a campfire.
+A grill is mostly used for cooking vanilla meats, but can also be used to cook sausages, bacons, and waffles.
