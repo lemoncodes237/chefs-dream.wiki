@@ -1,4 +1,4 @@
-Everything is in alphabetical order.
+Everything is in alphabetical order. The cookbook does NOT include secret recipes.
 
 **Amritsari Kulcha** (14 Hunger): Add potato, salt, dough, onion, and paprika to a fryer
 
@@ -30,6 +30,8 @@ Everything is in alphabetical order.
 
 **Banana Bread** (12 Hunger): Add egg, sugar, dough, and banana to an oven
 
+**Banana Cream Pie** (14 Hunger): Add egg, sugar, flour, lemon, and banana to an oven
+
 **Banana Ice Cream** (8 Hunger): Add sugar and banana to an ice cream machine
 
 **Banana Milk** (7 Hunger, 10s Haste I, 10s Strength I): Add sugar, banana, and milk to a mixer
@@ -49,6 +51,8 @@ Everything is in alphabetical order.
 **Beef Stew** (18 Hunger): Add potato, carrot, beetroot, and beef to a cooking pot
 
 **Beef Taco** (18 Hunger): Make a taco with steak, tomato, lettuce, and cheese
+
+**Beef Wellington** (2m Saturation): Add mushroom, beef, egg, salt, dough, ham, garlic, mustard to an oven
 
 **Beef with Mushrooms** (30s Saturation): Add mushroom, beef, onion, garlic, rice, and soy sauce to a fryer
 
@@ -110,6 +114,8 @@ Everything is in alphabetical order.
 
 **Chicken Noodle Soup** (16 Hunger): Add carrot, chicken, noodles, and onion to a cooking pot
 
+**Chicken Nuggets** (10 Hunger): Add chicken, salt, and flour to an oven
+
 **Chicken Pizza** (18 Hunger): Add chicken, dough, tomato, and cheese to an oven
 
 **Chicken Sandwich** (14 Hunger): Make a sandwich with cooked chicken and lettuce
@@ -121,6 +127,8 @@ Everything is in alphabetical order.
 **Chicken Tikka Masala** (1 Minute Saturation): Add chicken, salt, curry powder, garlic, rice, paprika, and yogurt to a cooking pot
 
 **Chicken Wings** (12 Hunger): Add chicken, salt, and flour to a fryer
+
+**Chili** (9 Hunger): Add salt, tomato, paprika, and beans to a cooking pot
 
 **Chili Cheese Dog** (20 Hunger): Put bread, sausage, tomato, and cheese to a fryer
 
@@ -228,6 +236,10 @@ Everything is in alphabetical order.
 
 **Egg Tart** (11 Hunger): Add egg, sugar, salt, flour, and milk to an oven
 
+**Fish and Chips** (15 Hunger): Add potato, cod, salt, and flour to a fryer
+
+**Fish Taco** (14 Hunger): Make a taco with cooked cod, tomato, and lettuce
+
 **Flour**: Grind wheat
 
 **Fortune Cookie** (8 Hunger): Add egg, sugar, and flour to an oven
@@ -243,6 +255,8 @@ Everything is in alphabetical order.
 **Fruit Punch** (8 Hunger, 10s Speed II): Add apple, melon, sugar, and orange to a mixer
 
 **Garlic** (2 Hunger): Break ferns
+
+**Garlic Bread** (8 Hunger): Add bread and garlic to an oven
 
 **Garnished Hotdog** (20 Hunger): Add bread, sausage, ketchup, and mustard to a fryer
 
@@ -330,6 +344,8 @@ Everything is in alphabetical order.
 
 **Lettuce** (2 Hunger): Touch, I mean, Break grass
 
+**Mac and Cheese** (7 Hunger): Add noodles and cheese to a cooking pot
+
 **Maeuntang** (30s Saturation): Add beetroot, cod, onion, garlic, paprika, and gochujang to a cooking pot
 
 **Mango** (2 Hunger): Break dark oak leaves
@@ -355,6 +371,8 @@ Everything is in alphabetical order.
 **Mango Sticky Rice** (8 Hunger): Add rice and mango to a cooking pot
 
 **Mapo Tofu** (30s Saturation): Add potato, porkchop, garlic, paprika, soy sauce, and tofu to a fryer
+
+**Mashed Potatoes** (10 Hunger): Add potato, salt, garlic, and milk to a cooking pot
 
 **Meat Stuffed Taco** (2 Min Saturation, 1 Min Slowness II): Make a taco with cooked porkchop, steak, cooked chicken, cooked mutton, and cooked rabbit
 
