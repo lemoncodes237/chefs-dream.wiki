@@ -570,6 +570,8 @@ Everything is in alphabetical order. The cookbook does NOT include secret recipe
 
 **Tomato** (2 Hunger): Break ferns
 
+**Tortilla** (1 Hunger): Add dough to a fryer
+
 **Triple Fish Roll** (20 Hunger): Make sushi with cod, salmon, and tropical fish
 
 **Tropical Cream Roll** (15 Hunger): Make sushi with tropical fish and cream cheese
